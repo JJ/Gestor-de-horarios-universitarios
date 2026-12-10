@@ -1,0 +1,1406 @@
+﻿pagina,horario,cuatrimestre,hora,dia,asignatura,grupo,subgrupo,aula
+1,1º A Grado en Ingeniería Informática,1er. cuatrimestre,9:30-10:30,Lunes,FFT,A,,0.7
+1,1º A Grado en Ingeniería Informática,1er. cuatrimestre,9:30-10:30,Martes,FS,A,,0.7
+1,1º A Grado en Ingeniería Informática,1er. cuatrimestre,9:30-10:30,Miércoles,ALEM,A,,0.7
+1,1º A Grado en Ingeniería Informática,1er. cuatrimestre,9:30-10:30,Jueves,ALEM,A,,0.7
+1,1º A Grado en Ingeniería Informática,1er. cuatrimestre,9:30-10:30,Viernes,FS,A,,0.7
+1,1º A Grado en Ingeniería Informática,1er. cuatrimestre,10:30-11:30,Lunes,FFT,A,,0.7
+1,1º A Grado en Ingeniería Informática,1er. cuatrimestre,10:30-11:30,Martes,ALEM,A,,0.7
+1,1º A Grado en Ingeniería Informática,1er. cuatrimestre,10:30-11:30,Miércoles,ALEM,A,A1,1.5
+1,1º A Grado en Ingeniería Informática,1er. cuatrimestre,10:30-11:30,Miércoles,FFT,A,A2,3.6
+1,1º A Grado en Ingeniería Informática,1er. cuatrimestre,10:30-11:30,Miércoles,FS,A,A3,2.3
+1,1º A Grado en Ingeniería Informática,1er. cuatrimestre,10:30-11:30,Jueves,FP,A,,0.7
+1,1º A Grado en Ingeniería Informática,1er. cuatrimestre,10:30-11:30,Viernes,FP,A,,0.7
+1,1º A Grado en Ingeniería Informática,1er. cuatrimestre,11:30-12:30,Lunes,FS,A,A1,2.6
+1,1º A Grado en Ingeniería Informática,1er. cuatrimestre,11:30-12:30,Lunes,FP,A,A2,3.3
+1,1º A Grado en Ingeniería Informática,1er. cuatrimestre,11:30-12:30,Lunes,ALEM,A,A3,0.7
+1,1º A Grado en Ingeniería Informática,1er. cuatrimestre,11:30-12:30,Martes,FFT,A,A1,3.6
+1,1º A Grado en Ingeniería Informática,1er. cuatrimestre,11:30-12:30,Martes,ALEM,A,A2,0.7
+1,1º A Grado en Ingeniería Informática,1er. cuatrimestre,11:30-12:30,Martes,FP,A,A3,3.3
+1,1º A Grado en Ingeniería Informática,1er. cuatrimestre,11:30-12:30,Miércoles,CA,A,A1,2.1
+1,1º A Grado en Ingeniería Informática,1er. cuatrimestre,11:30-12:30,Miércoles,FFT,A,A2,3.6
+1,1º A Grado en Ingeniería Informática,1er. cuatrimestre,11:30-12:30,Miércoles,FS,A,A3,2.3
+1,1º A Grado en Ingeniería Informática,1er. cuatrimestre,11:30-12:30,Jueves,CA,A,,0.7
+1,1º A Grado en Ingeniería Informática,1er. cuatrimestre,11:30-12:30,Viernes,FP,A,A1,3.1
+1,1º A Grado en Ingeniería Informática,1er. cuatrimestre,11:30-12:30,Viernes,FS,A,A2,3.5
+1,1º A Grado en Ingeniería Informática,1er. cuatrimestre,11:30-12:30,Viernes,FFT,A,A3,3.6
+1,1º A Grado en Ingeniería Informática,1er. cuatrimestre,12:30-13:30,Lunes,FS,A,A1,2.6
+1,1º A Grado en Ingeniería Informática,1er. cuatrimestre,12:30-13:30,Lunes,FP,A,A2,3.3
+1,1º A Grado en Ingeniería Informática,1er. cuatrimestre,12:30-13:30,Lunes,CA,A,A3,3.8
+1,1º A Grado en Ingeniería Informática,1er. cuatrimestre,12:30-13:30,Martes,FFT,A,A1,3.6
+1,1º A Grado en Ingeniería Informática,1er. cuatrimestre,12:30-13:30,Martes,CA,A,A2,3.2
+1,1º A Grado en Ingeniería Informática,1er. cuatrimestre,12:30-13:30,Martes,FP,A,A3,3.3
+1,1º A Grado en Ingeniería Informática,1er. cuatrimestre,12:30-13:30,Miércoles,CA,A,,0.7
+1,1º A Grado en Ingeniería Informática,1er. cuatrimestre,12:30-13:30,Jueves,CA,A,,0.7
+1,1º A Grado en Ingeniería Informática,1er. cuatrimestre,12:30-13:30,Viernes,FP,A,A1,3.1
+1,1º A Grado en Ingeniería Informática,1er. cuatrimestre,12:30-13:30,Viernes,FS,A,A2,3.5
+1,1º A Grado en Ingeniería Informática,1er. cuatrimestre,12:30-13:30,Viernes,FFT,A,A3,3.6
+1,1º A Grado en Ingeniería Informática,2º cuatrimestre,9:30-10:30,Lunes,IES,A,,0.2
+1,1º A Grado en Ingeniería Informática,2º cuatrimestre,9:30-10:30,Martes,ES,A,A1,2.2
+1,1º A Grado en Ingeniería Informática,2º cuatrimestre,9:30-10:30,Martes,TOC,A,A2,3.8
+1,1º A Grado en Ingeniería Informática,2º cuatrimestre,9:30-10:30,Martes,MP,A,A3,3.1
+1,1º A Grado en Ingeniería Informática,2º cuatrimestre,9:30-10:30,Miércoles,LMD,A,,0.2
+1,1º A Grado en Ingeniería Informática,2º cuatrimestre,9:30-10:30,Jueves,IES,A,,0.2
+1,1º A Grado en Ingeniería Informática,2º cuatrimestre,9:30-10:30,Viernes,MP,A,,0.2
+1,1º A Grado en Ingeniería Informática,2º cuatrimestre,10:30-11:30,Lunes,IES,A,,0.2
+1,1º A Grado en Ingeniería Informática,2º cuatrimestre,10:30-11:30,Martes,LMD,A,A1,1.3
+1,1º A Grado en Ingeniería Informática,2º cuatrimestre,10:30-11:30,Martes,TOC,A,A2,3.8
+1,1º A Grado en Ingeniería Informática,2º cuatrimestre,10:30-11:30,Martes,MP,A,A3,3.1
+1,1º A Grado en Ingeniería Informática,2º cuatrimestre,10:30-11:30,Miércoles,LMD,A,,0.2
+1,1º A Grado en Ingeniería Informática,2º cuatrimestre,10:30-11:30,Jueves,IES,A,,0.2
+1,1º A Grado en Ingeniería Informática,2º cuatrimestre,10:30-11:30,Viernes,ES,A,,0.2
+1,1º A Grado en Ingeniería Informática,2º cuatrimestre,11:30-12:30,Lunes,LMD,A,,0.2
+1,1º A Grado en Ingeniería Informática,2º cuatrimestre,11:30-12:30,Martes,TOC,A,,0.2
+1,1º A Grado en Ingeniería Informática,2º cuatrimestre,11:30-12:30,Miércoles,MP,A,A1,3.1
+1,1º A Grado en Ingeniería Informática,2º cuatrimestre,11:30-12:30,Miércoles,LMD,A,A2,1.1
+1,1º A Grado en Ingeniería Informática,2º cuatrimestre,11:30-12:30,Miércoles,TOC,A,A3,3.8
+1,1º A Grado en Ingeniería Informática,2º cuatrimestre,11:30-12:30,Jueves,ES,A,,0.2
+1,1º A Grado en Ingeniería Informática,2º cuatrimestre,11:30-12:30,Viernes,TOC,A,A1,3.8
+1,1º A Grado en Ingeniería Informática,2º cuatrimestre,11:30-12:30,Viernes,MP,A,A2,2.3
+1,1º A Grado en Ingeniería Informática,2º cuatrimestre,11:30-12:30,Viernes,ES,A,A3,3.7
+1,1º A Grado en Ingeniería Informática,2º cuatrimestre,12:30-13:30,Lunes,MP,A,,0.2
+1,1º A Grado en Ingeniería Informática,2º cuatrimestre,12:30-13:30,Martes,TOC,A,,0.2
+1,1º A Grado en Ingeniería Informática,2º cuatrimestre,12:30-13:30,Miércoles,MP,A,A1,3.1
+1,1º A Grado en Ingeniería Informática,2º cuatrimestre,12:30-13:30,Miércoles,ES,A,A2,2.2
+1,1º A Grado en Ingeniería Informática,2º cuatrimestre,12:30-13:30,Miércoles,TOC,A,A3,3.8
+1,1º A Grado en Ingeniería Informática,2º cuatrimestre,12:30-13:30,Jueves,ES,A,,0.2
+1,1º A Grado en Ingeniería Informática,2º cuatrimestre,12:30-13:30,Viernes,TOC,A,A1,3.8
+1,1º A Grado en Ingeniería Informática,2º cuatrimestre,12:30-13:30,Viernes,MP,A,A2,2.3
+1,1º A Grado en Ingeniería Informática,2º cuatrimestre,12:30-13:30,Viernes,LMD,A,A3,1.4
+2,1º B Grado en Ingeniería Informática,1er. cuatrimestre,9:30-10:30,Lunes,FP,B,B1,2.1
+2,1º B Grado en Ingeniería Informática,1er. cuatrimestre,9:30-10:30,Lunes,FFT,B,B2,3.6
+2,1º B Grado en Ingeniería Informática,1er. cuatrimestre,9:30-10:30,Lunes,ALEM,B,B3,1.7
+2,1º B Grado en Ingeniería Informática,1er. cuatrimestre,9:30-10:30,Martes,FFT,B,B1,3.6
+2,1º B Grado en Ingeniería Informática,1er. cuatrimestre,9:30-10:30,Martes,CA,B,B2,2.6
+2,1º B Grado en Ingeniería Informática,1er. cuatrimestre,9:30-10:30,Martes,FS,B,B3,3.7
+2,1º B Grado en Ingeniería Informática,1er. cuatrimestre,9:30-10:30,Miércoles,ALEM,B,B1,1.5
+2,1º B Grado en Ingeniería Informática,1er. cuatrimestre,9:30-10:30,Miércoles,FS,B,B2,2.9
+2,1º B Grado en Ingeniería Informática,1er. cuatrimestre,9:30-10:30,Miércoles,FP,B,B3,3.3
+2,1º B Grado en Ingeniería Informática,1er. cuatrimestre,9:30-10:30,Jueves,FS,B,B1,2.2
+2,1º B Grado en Ingeniería Informática,1er. cuatrimestre,9:30-10:30,Jueves,FP,B,B2,3.5
+2,1º B Grado en Ingeniería Informática,1er. cuatrimestre,9:30-10:30,Jueves,FFT,B,B3,3.6
+2,1º B Grado en Ingeniería Informática,1er. cuatrimestre,9:30-10:30,Viernes,FS,B,,0.6
+2,1º B Grado en Ingeniería Informática,1er. cuatrimestre,10:30-11:30,Lunes,FP,B,B1,2.1
+2,1º B Grado en Ingeniería Informática,1er. cuatrimestre,10:30-11:30,Lunes,FFT,B,B2,3.6
+2,1º B Grado en Ingeniería Informática,1er. cuatrimestre,10:30-11:30,Lunes,CA,B,B3,3.3
+2,1º B Grado en Ingeniería Informática,1er. cuatrimestre,10:30-11:30,Martes,FFT,B,B1,3.6
+2,1º B Grado en Ingeniería Informática,1er. cuatrimestre,10:30-11:30,Martes,ALEM,B,B2,1.7
+2,1º B Grado en Ingeniería Informática,1er. cuatrimestre,10:30-11:30,Martes,FS,B,B3,3.7
+2,1º B Grado en Ingeniería Informática,1er. cuatrimestre,10:30-11:30,Miércoles,CA,B,B1,3.5
+2,1º B Grado en Ingeniería Informática,1er. cuatrimestre,10:30-11:30,Miércoles,FS,B,B2,2.9
+2,1º B Grado en Ingeniería Informática,1er. cuatrimestre,10:30-11:30,Miércoles,FP,B,B3,3.3
+2,1º B Grado en Ingeniería Informática,1er. cuatrimestre,10:30-11:30,Jueves,FS,B,B1,2.2
+2,1º B Grado en Ingeniería Informática,1er. cuatrimestre,10:30-11:30,Jueves,FP,B,B2,3.5
+2,1º B Grado en Ingeniería Informática,1er. cuatrimestre,10:30-11:30,Jueves,FFT,B,B3,3.6
+2,1º B Grado en Ingeniería Informática,1er. cuatrimestre,10:30-11:30,Viernes,FS,B,,0.6
+2,1º B Grado en Ingeniería Informática,1er. cuatrimestre,11:30-12:30,Lunes,FP,B,,0.6
+2,1º B Grado en Ingeniería Informática,1er. cuatrimestre,11:30-12:30,Martes,FFT,B,,0.6
+2,1º B Grado en Ingeniería Informática,1er. cuatrimestre,11:30-12:30,Miércoles,CA,B,,0.6
+2,1º B Grado en Ingeniería Informática,1er. cuatrimestre,11:30-12:30,Jueves,CA,B,,0.6
+2,1º B Grado en Ingeniería Informática,1er. cuatrimestre,11:30-12:30,Viernes,ALEM,B,,0.6
+2,1º B Grado en Ingeniería Informática,1er. cuatrimestre,12:30-13:30,Lunes,FP,B,,0.6
+2,1º B Grado en Ingeniería Informática,1er. cuatrimestre,12:30-13:30,Martes,FFT,B,,0.6
+2,1º B Grado en Ingeniería Informática,1er. cuatrimestre,12:30-13:30,Miércoles,ALEM,B,,0.6
+2,1º B Grado en Ingeniería Informática,1er. cuatrimestre,12:30-13:30,Jueves,CA,B,,0.6
+2,1º B Grado en Ingeniería Informática,1er. cuatrimestre,12:30-13:30,Viernes,ALEM,B,,0.6
+2,1º B Grado en Ingeniería Informática,2º cuatrimestre,9:30-10:30,Lunes,ES,B,B1,2.3
+2,1º B Grado en Ingeniería Informática,2º cuatrimestre,9:30-10:30,Lunes,TOC,B,B2,3.8
+2,1º B Grado en Ingeniería Informática,2º cuatrimestre,9:30-10:30,Lunes,MP,B,B3,2.6
+2,1º B Grado en Ingeniería Informática,2º cuatrimestre,9:30-10:30,Martes,ES,B,,0.6
+2,1º B Grado en Ingeniería Informática,2º cuatrimestre,9:30-10:30,Miércoles,LMD,B,,0.6
+2,1º B Grado en Ingeniería Informática,2º cuatrimestre,9:30-10:30,Jueves,TOC,B,B1,3.8
+2,1º B Grado en Ingeniería Informática,2º cuatrimestre,9:30-10:30,Jueves,MP,B,B2,2.6
+2,1º B Grado en Ingeniería Informática,2º cuatrimestre,9:30-10:30,Jueves,ES,B,B3,2.3
+2,1º B Grado en Ingeniería Informática,2º cuatrimestre,9:30-10:30,Viernes,MP,B,B1,2.6
+2,1º B Grado en Ingeniería Informática,2º cuatrimestre,9:30-10:30,Viernes,ES,B,B2,2.2
+2,1º B Grado en Ingeniería Informática,2º cuatrimestre,9:30-10:30,Viernes,TOC,B,B3,3.8
+2,1º B Grado en Ingeniería Informática,2º cuatrimestre,10:30-11:30,Lunes,LMD,B,B1,0.6
+2,1º B Grado en Ingeniería Informática,2º cuatrimestre,10:30-11:30,Lunes,TOC,B,B2,3.8
+2,1º B Grado en Ingeniería Informática,2º cuatrimestre,10:30-11:30,Lunes,MP,B,B3,2.6
+2,1º B Grado en Ingeniería Informática,2º cuatrimestre,10:30-11:30,Martes,ES,B,,0.6
+2,1º B Grado en Ingeniería Informática,2º cuatrimestre,10:30-11:30,Miércoles,LMD,B,,0.6
+2,1º B Grado en Ingeniería Informática,2º cuatrimestre,10:30-11:30,Jueves,TOC,B,B1,3.8
+2,1º B Grado en Ingeniería Informática,2º cuatrimestre,10:30-11:30,Jueves,MP,B,B2,2.6
+2,1º B Grado en Ingeniería Informática,2º cuatrimestre,10:30-11:30,Jueves,LMD,B,B3,1.8
+2,1º B Grado en Ingeniería Informática,2º cuatrimestre,10:30-11:30,Viernes,MP,B,B1,2.6
+2,1º B Grado en Ingeniería Informática,2º cuatrimestre,10:30-11:30,Viernes,LMD,B,B2,0.6
+2,1º B Grado en Ingeniería Informática,2º cuatrimestre,10:30-11:30,Viernes,TOC,B,B3,3.8
+2,1º B Grado en Ingeniería Informática,2º cuatrimestre,11:30-12:30,Lunes,IES,B,,0.6
+2,1º B Grado en Ingeniería Informática,2º cuatrimestre,11:30-12:30,Martes,IES,B,,0.6
+2,1º B Grado en Ingeniería Informática,2º cuatrimestre,11:30-12:30,Miércoles,TOC,B,,0.6
+2,1º B Grado en Ingeniería Informática,2º cuatrimestre,11:30-12:30,Jueves,ES,B,,0.6
+2,1º B Grado en Ingeniería Informática,2º cuatrimestre,11:30-12:30,Viernes,LMD,B,,0.6
+2,1º B Grado en Ingeniería Informática,2º cuatrimestre,12:30-13:30,Lunes,IES,B,,0.6
+2,1º B Grado en Ingeniería Informática,2º cuatrimestre,12:30-13:30,Martes,IES,B,,0.6
+2,1º B Grado en Ingeniería Informática,2º cuatrimestre,12:30-13:30,Miércoles,TOC,B,,0.6
+2,1º B Grado en Ingeniería Informática,2º cuatrimestre,12:30-13:30,Jueves,MP,B,,0.6
+2,1º B Grado en Ingeniería Informática,2º cuatrimestre,12:30-13:30,Viernes,MP,B,,0.6
+3,1º C Grado en Ingeniería Informática,1er. cuatrimestre,9:30-10:30,Lunes,CA,C,,0.1
+3,1º C Grado en Ingeniería Informática,1er. cuatrimestre,9:30-10:30,Martes,FS,C,,0.1
+3,1º C Grado en Ingeniería Informática,1er. cuatrimestre,9:30-10:30,Miércoles,FP,C,,0.1
+3,1º C Grado en Ingeniería Informática,1er. cuatrimestre,9:30-10:30,Jueves,FFT,C,,0.1
+3,1º C Grado en Ingeniería Informática,1er. cuatrimestre,9:30-10:30,Viernes,FS,C,C1,2.2
+3,1º C Grado en Ingeniería Informática,1er. cuatrimestre,9:30-10:30,Viernes,FFT,C,C2,3.6
+3,1º C Grado en Ingeniería Informática,1er. cuatrimestre,10:30-11:30,Lunes,ALEM,C,,0.1
+3,1º C Grado en Ingeniería Informática,1er. cuatrimestre,10:30-11:30,Martes,FS,C,,0.1
+3,1º C Grado en Ingeniería Informática,1er. cuatrimestre,10:30-11:30,Miércoles,FP,C,,0.1
+3,1º C Grado en Ingeniería Informática,1er. cuatrimestre,10:30-11:30,Jueves,FFT,C,,0.1
+3,1º C Grado en Ingeniería Informática,1er. cuatrimestre,10:30-11:30,Viernes,FS,C,C1,2.2
+3,1º C Grado en Ingeniería Informática,1er. cuatrimestre,10:30-11:30,Viernes,FFT,C,C2,3.6
+3,1º C Grado en Ingeniería Informática,1er. cuatrimestre,11:30-12:30,Lunes,FFT,C,C1,3.6
+3,1º C Grado en Ingeniería Informática,1er. cuatrimestre,11:30-12:30,Lunes,FS,C,C2,2.4
+3,1º C Grado en Ingeniería Informática,1er. cuatrimestre,11:30-12:30,Martes,CA,C,C1,3.2
+3,1º C Grado en Ingeniería Informática,1er. cuatrimestre,11:30-12:30,Martes,FP,C,C2,2.3
+3,1º C Grado en Ingeniería Informática,1er. cuatrimestre,11:30-12:30,Miércoles,FP,C,C1,2.2
+3,1º C Grado en Ingeniería Informática,1er. cuatrimestre,11:30-12:30,Miércoles,ALEM,C,C2,0.1
+3,1º C Grado en Ingeniería Informática,1er. cuatrimestre,11:30-12:30,Jueves,ALEM,C,,0.1
+3,1º C Grado en Ingeniería Informática,1er. cuatrimestre,11:30-12:30,Viernes,CA,C,,0.1
+3,1º C Grado en Ingeniería Informática,1er. cuatrimestre,12:30-13:30,Lunes,FFT,C,C1,3.6
+3,1º C Grado en Ingeniería Informática,1er. cuatrimestre,12:30-13:30,Lunes,FS,C,C2,2.4
+3,1º C Grado en Ingeniería Informática,1er. cuatrimestre,12:30-13:30,Martes,ALEM,C,C1,1.4
+3,1º C Grado en Ingeniería Informática,1er. cuatrimestre,12:30-13:30,Martes,FP,C,C2,3.3
+3,1º C Grado en Ingeniería Informática,1er. cuatrimestre,12:30-13:30,Miércoles,FP,C,C1,2.2
+3,1º C Grado en Ingeniería Informática,1er. cuatrimestre,12:30-13:30,Miércoles,CA,C,C2,2.1
+3,1º C Grado en Ingeniería Informática,1er. cuatrimestre,12:30-13:30,Jueves,ALEM,C,,0.1
+3,1º C Grado en Ingeniería Informática,1er. cuatrimestre,12:30-13:30,Viernes,CA,C,,0.1
+3,1º C Grado en Ingeniería Informática,2º cuatrimestre,9:30-10:30,Lunes,IES,C,,0.5
+3,1º C Grado en Ingeniería Informática,2º cuatrimestre,9:30-10:30,Martes,TOC,C,,0.5
+3,1º C Grado en Ingeniería Informática,2º cuatrimestre,9:30-10:30,Miércoles,ES,C,,0.5
+3,1º C Grado en Ingeniería Informática,2º cuatrimestre,9:30-10:30,Jueves,ES,C,,0.5
+3,1º C Grado en Ingeniería Informática,2º cuatrimestre,9:30-10:30,Viernes,MP,C,,0.5
+3,1º C Grado en Ingeniería Informática,2º cuatrimestre,10:30-11:30,Lunes,IES,C,,0.5
+3,1º C Grado en Ingeniería Informática,2º cuatrimestre,10:30-11:30,Martes,TOC,C,,0.5
+3,1º C Grado en Ingeniería Informática,2º cuatrimestre,10:30-11:30,Miércoles,LMD,C,,0.5
+3,1º C Grado en Ingeniería Informática,2º cuatrimestre,10:30-11:30,Jueves,ES,C,,0.5
+3,1º C Grado en Ingeniería Informática,2º cuatrimestre,10:30-11:30,Viernes,IES,C,,0.5
+3,1º C Grado en Ingeniería Informática,2º cuatrimestre,11:30-12:30,Lunes,TOC,C,C1,3.8
+3,1º C Grado en Ingeniería Informática,2º cuatrimestre,11:30-12:30,Lunes,ES,C,C2,2.4
+3,1º C Grado en Ingeniería Informática,2º cuatrimestre,11:30-12:30,Martes,LMD,C,C1,1.3
+3,1º C Grado en Ingeniería Informática,2º cuatrimestre,11:30-12:30,Martes,MP,C,C2,2.1
+3,1º C Grado en Ingeniería Informática,2º cuatrimestre,11:30-12:30,Miércoles,LMD,C,,0.5
+3,1º C Grado en Ingeniería Informática,2º cuatrimestre,11:30-12:30,Jueves,MP,C,C1,2.2
+3,1º C Grado en Ingeniería Informática,2º cuatrimestre,11:30-12:30,Jueves,TOC,C,C2,3.8
+3,1º C Grado en Ingeniería Informática,2º cuatrimestre,11:30-12:30,Viernes,IES,C,,0.5
+3,1º C Grado en Ingeniería Informática,2º cuatrimestre,12:30-13:30,Lunes,TOC,C,C1,3.8
+3,1º C Grado en Ingeniería Informática,2º cuatrimestre,12:30-13:30,Lunes,LMD,C,C2,0.5
+3,1º C Grado en Ingeniería Informática,2º cuatrimestre,12:30-13:30,Martes,ES,C,C1,2.3
+3,1º C Grado en Ingeniería Informática,2º cuatrimestre,12:30-13:30,Martes,MP,C,C2,2.1
+3,1º C Grado en Ingeniería Informática,2º cuatrimestre,12:30-13:30,Miércoles,MP,C,,0.5
+3,1º C Grado en Ingeniería Informática,2º cuatrimestre,12:30-13:30,Jueves,MP,C,C1,2.2
+3,1º C Grado en Ingeniería Informática,2º cuatrimestre,12:30-13:30,Jueves,TOC,C,C2,3.8
+3,1º C Grado en Ingeniería Informática,2º cuatrimestre,12:30-13:30,Viernes,LMD,C,,0.5
+4,1º D Grado en Ingeniería Informática,1er. cuatrimestre,15:30-16:30,Lunes,FS,D,,0.2
+4,1º D Grado en Ingeniería Informática,1er. cuatrimestre,15:30-16:30,Martes,CA,D,D1,2.8
+4,1º D Grado en Ingeniería Informática,1er. cuatrimestre,15:30-16:30,Martes,FP,D,D2,2.1
+4,1º D Grado en Ingeniería Informática,1er. cuatrimestre,15:30-16:30,Martes,FS,D,D3,2.3
+4,1º D Grado en Ingeniería Informática,1er. cuatrimestre,15:30-16:30,Miércoles,FP,D,,0.2
+4,1º D Grado en Ingeniería Informática,1er. cuatrimestre,15:30-16:30,Jueves,FP,D,,0.2
+4,1º D Grado en Ingeniería Informática,1er. cuatrimestre,15:30-16:30,Viernes,CA,D,,0.2
+4,1º D Grado en Ingeniería Informática,1er. cuatrimestre,16:30-17:30,Lunes,FS,D,,0.2
+4,1º D Grado en Ingeniería Informática,1er. cuatrimestre,16:30-17:30,Martes,ALEM,D,D1,1.2
+4,1º D Grado en Ingeniería Informática,1er. cuatrimestre,16:30-17:30,Martes,FP,D,D2,2.1
+4,1º D Grado en Ingeniería Informática,1er. cuatrimestre,16:30-17:30,Martes,FS,D,D3,2.3
+4,1º D Grado en Ingeniería Informática,1er. cuatrimestre,16:30-17:30,Miércoles,CA,D,,0.2
+4,1º D Grado en Ingeniería Informática,1er. cuatrimestre,16:30-17:30,Jueves,ALEM,D,,0.2
+4,1º D Grado en Ingeniería Informática,1er. cuatrimestre,16:30-17:30,Viernes,ALEM,D,,0.2
+4,1º D Grado en Ingeniería Informática,1er. cuatrimestre,17:30-18:30,Lunes,FP,D,D1,2.2
+4,1º D Grado en Ingeniería Informática,1er. cuatrimestre,17:30-18:30,Lunes,FS,D,D2,3.2
+4,1º D Grado en Ingeniería Informática,1er. cuatrimestre,17:30-18:30,Lunes,FFT,D,D3,3.6
+4,1º D Grado en Ingeniería Informática,1er. cuatrimestre,17:30-18:30,Martes,FFT,D,,0.2
+4,1º D Grado en Ingeniería Informática,1er. cuatrimestre,17:30-18:30,Miércoles,CA,D,,0.2
+4,1º D Grado en Ingeniería Informática,1er. cuatrimestre,17:30-18:30,Jueves,FFT,D,D1,3.6
+4,1º D Grado en Ingeniería Informática,1er. cuatrimestre,17:30-18:30,Jueves,CA,D,D2,3.2
+4,1º D Grado en Ingeniería Informática,1er. cuatrimestre,17:30-18:30,Jueves,FP,D,D3,3.5
+4,1º D Grado en Ingeniería Informática,1er. cuatrimestre,17:30-18:30,Viernes,FS,D,D1,2.4
+4,1º D Grado en Ingeniería Informática,1er. cuatrimestre,17:30-18:30,Viernes,FFT,D,D2,3.6
+4,1º D Grado en Ingeniería Informática,1er. cuatrimestre,17:30-18:30,Viernes,ALEM,D,D3,1.6
+4,1º D Grado en Ingeniería Informática,1er. cuatrimestre,18:30-19:30,Lunes,FP,D,D1,2.2
+4,1º D Grado en Ingeniería Informática,1er. cuatrimestre,18:30-19:30,Lunes,FS,D,D2,3.2
+4,1º D Grado en Ingeniería Informática,1er. cuatrimestre,18:30-19:30,Lunes,FFT,D,D3,3.6
+4,1º D Grado en Ingeniería Informática,1er. cuatrimestre,18:30-19:30,Martes,FFT,D,,0.2
+4,1º D Grado en Ingeniería Informática,1er. cuatrimestre,18:30-19:30,Miércoles,ALEM,D,,0.2
+4,1º D Grado en Ingeniería Informática,1er. cuatrimestre,18:30-19:30,Jueves,FFT,D,D1,3.6
+4,1º D Grado en Ingeniería Informática,1er. cuatrimestre,18:30-19:30,Jueves,ALEM,D,D2,1.6
+4,1º D Grado en Ingeniería Informática,1er. cuatrimestre,18:30-19:30,Jueves,FP,D,D3,3.5
+4,1º D Grado en Ingeniería Informática,1er. cuatrimestre,18:30-19:30,Viernes,FS,D,D1,2.4
+4,1º D Grado en Ingeniería Informática,1er. cuatrimestre,18:30-19:30,Viernes,FFT,D,D2,3.6
+4,1º D Grado en Ingeniería Informática,1er. cuatrimestre,18:30-19:30,Viernes,CA,D,D3,2.2
+4,1º D Grado en Ingeniería Informática,2º cuatrimestre,15:30-16:30,Lunes,TOC,D,,0.2
+4,1º D Grado en Ingeniería Informática,2º cuatrimestre,15:30-16:30,Martes,LMD,D,,0.2
+4,1º D Grado en Ingeniería Informática,2º cuatrimestre,15:30-16:30,Miércoles,IES,D,,0.2
+4,1º D Grado en Ingeniería Informática,2º cuatrimestre,15:30-16:30,Jueves,ES,D,,0.2
+4,1º D Grado en Ingeniería Informática,2º cuatrimestre,15:30-16:30,Viernes,IES,D,,0.2
+4,1º D Grado en Ingeniería Informática,2º cuatrimestre,16:30-17:30,Lunes,TOC,D,,0.2
+4,1º D Grado en Ingeniería Informática,2º cuatrimestre,16:30-17:30,Martes,ES,D,,0.2
+4,1º D Grado en Ingeniería Informática,2º cuatrimestre,16:30-17:30,Miércoles,IES,D,,0.2
+4,1º D Grado en Ingeniería Informática,2º cuatrimestre,16:30-17:30,Jueves,ES,D,,0.2
+4,1º D Grado en Ingeniería Informática,2º cuatrimestre,16:30-17:30,Viernes,IES,D,,0.2
+4,1º D Grado en Ingeniería Informática,2º cuatrimestre,17:30-18:30,Lunes,ES,D,D1,3.5
+4,1º D Grado en Ingeniería Informática,2º cuatrimestre,17:30-18:30,Lunes,TOC,D,D2,3.8
+4,1º D Grado en Ingeniería Informática,2º cuatrimestre,17:30-18:30,Lunes,MP,D,D3,3.1
+4,1º D Grado en Ingeniería Informática,2º cuatrimestre,17:30-18:30,Martes,MP,D,,0.2
+4,1º D Grado en Ingeniería Informática,2º cuatrimestre,17:30-18:30,Miércoles,TOC,D,D1,3.8
+4,1º D Grado en Ingeniería Informática,2º cuatrimestre,17:30-18:30,Miércoles,MP,D,D2,2.7
+4,1º D Grado en Ingeniería Informática,2º cuatrimestre,17:30-18:30,Miércoles,LMD,D,D3,1.8
+4,1º D Grado en Ingeniería Informática,2º cuatrimestre,17:30-18:30,Jueves,LMD,D,,0.2
+4,1º D Grado en Ingeniería Informática,2º cuatrimestre,17:30-18:30,Viernes,MP,D,D1,3.1
+4,1º D Grado en Ingeniería Informática,2º cuatrimestre,17:30-18:30,Viernes,ES,D,D2,3.3
+4,1º D Grado en Ingeniería Informática,2º cuatrimestre,17:30-18:30,Viernes,TOC,D,D3,3.8
+4,1º D Grado en Ingeniería Informática,2º cuatrimestre,18:30-19:30,Lunes,LMD,D,D1,1.8
+4,1º D Grado en Ingeniería Informática,2º cuatrimestre,18:30-19:30,Lunes,TOC,D,D2,3.8
+4,1º D Grado en Ingeniería Informática,2º cuatrimestre,18:30-19:30,Lunes,MP,D,D3,3.1
+4,1º D Grado en Ingeniería Informática,2º cuatrimestre,18:30-19:30,Martes,MP,D,,0.2
+4,1º D Grado en Ingeniería Informática,2º cuatrimestre,18:30-19:30,Miércoles,TOC,D,D1,3.8
+4,1º D Grado en Ingeniería Informática,2º cuatrimestre,18:30-19:30,Miércoles,MP,D,D2,2.7
+4,1º D Grado en Ingeniería Informática,2º cuatrimestre,18:30-19:30,Miércoles,ES,D,D3,3.9
+4,1º D Grado en Ingeniería Informática,2º cuatrimestre,18:30-19:30,Jueves,LMD,D,,0.2
+4,1º D Grado en Ingeniería Informática,2º cuatrimestre,18:30-19:30,Viernes,MP,D,D1,3.1
+4,1º D Grado en Ingeniería Informática,2º cuatrimestre,18:30-19:30,Viernes,LMD,D,D2,1.4
+4,1º D Grado en Ingeniería Informática,2º cuatrimestre,18:30-19:30,Viernes,TOC,D,D3,3.8
+5,1º E Grado en Ingeniería Informática,1er. cuatrimestre,15:30-16:30,Lunes,FS,E,E1,2.4
+5,1º E Grado en Ingeniería Informática,1er. cuatrimestre,15:30-16:30,Lunes,FP,E,E2,3.3
+5,1º E Grado en Ingeniería Informática,1er. cuatrimestre,15:30-16:30,Lunes,CA,E,E3,2.3
+5,1º E Grado en Ingeniería Informática,1er. cuatrimestre,15:30-16:30,Martes,FS,E,,0.3
+5,1º E Grado en Ingeniería Informática,1er. cuatrimestre,15:30-16:30,Miércoles,FP,E,,0.3
+5,1º E Grado en Ingeniería Informática,1er. cuatrimestre,15:30-16:30,Jueves,FP,E,E1,2.2
+5,1º E Grado en Ingeniería Informática,1er. cuatrimestre,15:30-16:30,Jueves,FS,E,E2,3.2
+5,1º E Grado en Ingeniería Informática,1er. cuatrimestre,15:30-16:30,Jueves,FFT,E,E3,3.6
+5,1º E Grado en Ingeniería Informática,1er. cuatrimestre,15:30-16:30,Viernes,CA,E,,0.3
+5,1º E Grado en Ingeniería Informática,1er. cuatrimestre,16:30-17:30,Lunes,FS,E,E1,2.4
+5,1º E Grado en Ingeniería Informática,1er. cuatrimestre,16:30-17:30,Lunes,FP,E,E2,3.3
+5,1º E Grado en Ingeniería Informática,1er. cuatrimestre,16:30-17:30,Lunes,ALEM,E,E3,1.4
+5,1º E Grado en Ingeniería Informática,1er. cuatrimestre,16:30-17:30,Martes,FS,E,,0.3
+5,1º E Grado en Ingeniería Informática,1er. cuatrimestre,16:30-17:30,Miércoles,FP,E,,0.3
+5,1º E Grado en Ingeniería Informática,1er. cuatrimestre,16:30-17:30,Jueves,FP,E,E1,2.2
+5,1º E Grado en Ingeniería Informática,1er. cuatrimestre,16:30-17:30,Jueves,FS,E,E2,3.2
+5,1º E Grado en Ingeniería Informática,1er. cuatrimestre,16:30-17:30,Jueves,FFT,E,E3,3.6
+5,1º E Grado en Ingeniería Informática,1er. cuatrimestre,16:30-17:30,Viernes,CA,E,,0.3
+5,1º E Grado en Ingeniería Informática,1er. cuatrimestre,17:30-18:30,Lunes,CA,E,,0.3
+5,1º E Grado en Ingeniería Informática,1er. cuatrimestre,17:30-18:30,Martes,CA,E,E1,2.4
+5,1º E Grado en Ingeniería Informática,1er. cuatrimestre,17:30-18:30,Martes,FFT,E,E2,3.6
+5,1º E Grado en Ingeniería Informática,1er. cuatrimestre,17:30-18:30,Martes,FS,E,E3,3.5
+5,1º E Grado en Ingeniería Informática,1er. cuatrimestre,17:30-18:30,Miércoles,FFT,E,E1,3.6
+5,1º E Grado en Ingeniería Informática,1er. cuatrimestre,17:30-18:30,Miércoles,ALEM,E,E2,1.4
+5,1º E Grado en Ingeniería Informática,1er. cuatrimestre,17:30-18:30,Miércoles,FP,E,E3,3.5
+5,1º E Grado en Ingeniería Informática,1er. cuatrimestre,17:30-18:30,Jueves,FFT,E,,0.3
+5,1º E Grado en Ingeniería Informática,1er. cuatrimestre,17:30-18:30,Viernes,ALEM,E,,0.3
+5,1º E Grado en Ingeniería Informática,1er. cuatrimestre,18:30-19:30,Lunes,ALEM,E,,0.3
+5,1º E Grado en Ingeniería Informática,1er. cuatrimestre,18:30-19:30,Martes,ALEM,E,E1,1.6
+5,1º E Grado en Ingeniería Informática,1er. cuatrimestre,18:30-19:30,Martes,FFT,E,E2,3.6
+5,1º E Grado en Ingeniería Informática,1er. cuatrimestre,18:30-19:30,Martes,FS,E,E3,3.5
+5,1º E Grado en Ingeniería Informática,1er. cuatrimestre,18:30-19:30,Miércoles,FFT,E,E1,3.6
+5,1º E Grado en Ingeniería Informática,1er. cuatrimestre,18:30-19:30,Miércoles,CA,E,E2,2.4
+5,1º E Grado en Ingeniería Informática,1er. cuatrimestre,18:30-19:30,Miércoles,FP,E,E3,3.5
+5,1º E Grado en Ingeniería Informática,1er. cuatrimestre,18:30-19:30,Jueves,FFT,E,,0.3
+5,1º E Grado en Ingeniería Informática,1er. cuatrimestre,18:30-19:30,Viernes,ALEM,E,,0.3
+5,1º E Grado en Ingeniería Informática,2º cuatrimestre,15:30-16:30,Lunes,TOC,E,,0.3
+5,1º E Grado en Ingeniería Informática,2º cuatrimestre,15:30-16:30,Martes,MP,E,E1,3.1
+5,1º E Grado en Ingeniería Informática,2º cuatrimestre,15:30-16:30,Martes,TOC,E,E2,3.8
+5,1º E Grado en Ingeniería Informática,2º cuatrimestre,15:30-16:30,Martes,ES,E,E3,2.8
+5,1º E Grado en Ingeniería Informática,2º cuatrimestre,15:30-16:30,Miércoles,TOC,E,E1,3.8
+5,1º E Grado en Ingeniería Informática,2º cuatrimestre,15:30-16:30,Miércoles,ES,E,E2,2.3
+5,1º E Grado en Ingeniería Informática,2º cuatrimestre,15:30-16:30,Miércoles,MP,E,E3,2.1
+5,1º E Grado en Ingeniería Informática,2º cuatrimestre,15:30-16:30,Jueves,LMD,E,E1,1.8
+5,1º E Grado en Ingeniería Informática,2º cuatrimestre,15:30-16:30,Jueves,MP,E,E2,2.1
+5,1º E Grado en Ingeniería Informática,2º cuatrimestre,15:30-16:30,Jueves,TOC,E,E3,3.8
+5,1º E Grado en Ingeniería Informática,2º cuatrimestre,15:30-16:30,Viernes,ES,E,,0.3
+5,1º E Grado en Ingeniería Informática,2º cuatrimestre,16:30-17:30,Lunes,TOC,E,,0.3
+5,1º E Grado en Ingeniería Informática,2º cuatrimestre,16:30-17:30,Martes,MP,E,E1,3.1
+5,1º E Grado en Ingeniería Informática,2º cuatrimestre,16:30-17:30,Martes,TOC,E,E2,3.8
+5,1º E Grado en Ingeniería Informática,2º cuatrimestre,16:30-17:30,Martes,LMD,E,E3,1.8
+5,1º E Grado en Ingeniería Informática,2º cuatrimestre,16:30-17:30,Miércoles,TOC,E,E1,3.8
+5,1º E Grado en Ingeniería Informática,2º cuatrimestre,16:30-17:30,Miércoles,LMD,E,E2,1.8
+5,1º E Grado en Ingeniería Informática,2º cuatrimestre,16:30-17:30,Miércoles,MP,E,E3,2.1
+5,1º E Grado en Ingeniería Informática,2º cuatrimestre,16:30-17:30,Jueves,ES,E,E1,3.2
+5,1º E Grado en Ingeniería Informática,2º cuatrimestre,16:30-17:30,Jueves,MP,E,E2,2.1
+5,1º E Grado en Ingeniería Informática,2º cuatrimestre,16:30-17:30,Jueves,TOC,E,E3,3.8
+5,1º E Grado en Ingeniería Informática,2º cuatrimestre,16:30-17:30,Viernes,ES,E,,0.3
+5,1º E Grado en Ingeniería Informática,2º cuatrimestre,17:30-18:30,Lunes,LMD,E,,0.3
+5,1º E Grado en Ingeniería Informática,2º cuatrimestre,17:30-18:30,Martes,IES,E,,0.3
+5,1º E Grado en Ingeniería Informática,2º cuatrimestre,17:30-18:30,Miércoles,IES,E,,0.3
+5,1º E Grado en Ingeniería Informática,2º cuatrimestre,17:30-18:30,Jueves,MP,E,,0.3
+5,1º E Grado en Ingeniería Informática,2º cuatrimestre,17:30-18:30,Viernes,LMD,E,,0.3
+5,1º E Grado en Ingeniería Informática,2º cuatrimestre,18:30-19:30,Lunes,LMD,E,,0.3
+5,1º E Grado en Ingeniería Informática,2º cuatrimestre,18:30-19:30,Martes,IES,E,,0.3
+5,1º E Grado en Ingeniería Informática,2º cuatrimestre,18:30-19:30,Miércoles,IES,E,,0.3
+5,1º E Grado en Ingeniería Informática,2º cuatrimestre,18:30-19:30,Jueves,ES,E,,0.3
+5,1º E Grado en Ingeniería Informática,2º cuatrimestre,18:30-19:30,Viernes,MP,E,,0.3
+6,1º F Grado en Ingeniería Informática,1er. cuatrimestre,15:30-16:30,Lunes,FFT,F,,0.5
+6,1º F Grado en Ingeniería Informática,1er. cuatrimestre,15:30-16:30,Martes,FP,F,F1,3.8
+6,1º F Grado en Ingeniería Informática,1er. cuatrimestre,15:30-16:30,Martes,ALEM,F,F2,1.2
+6,1º F Grado en Ingeniería Informática,1er. cuatrimestre,15:30-16:30,Miércoles,FFT,F,F1,3.6
+6,1º F Grado en Ingeniería Informática,1er. cuatrimestre,15:30-16:30,Miércoles,FS,F,F2,3.2
+6,1º F Grado en Ingeniería Informática,1er. cuatrimestre,15:30-16:30,Jueves,FS,F,F1,2.4
+6,1º F Grado en Ingeniería Informática,1er. cuatrimestre,15:30-16:30,Jueves,FP,F,F2,2.6
+6,1º F Grado en Ingeniería Informática,1er. cuatrimestre,15:30-16:30,Viernes,ALEM,F,,0.5
+6,1º F Grado en Ingeniería Informática,1er. cuatrimestre,16:30-17:30,Lunes,FFT,F,,0.5
+6,1º F Grado en Ingeniería Informática,1er. cuatrimestre,16:30-17:30,Martes,FP,F,F1,3.8
+6,1º F Grado en Ingeniería Informática,1er. cuatrimestre,16:30-17:30,Martes,CA,F,F2,2.8
+6,1º F Grado en Ingeniería Informática,1er. cuatrimestre,16:30-17:30,Miércoles,FFT,F,F1,3.6
+6,1º F Grado en Ingeniería Informática,1er. cuatrimestre,16:30-17:30,Miércoles,FS,F,F2,3.2
+6,1º F Grado en Ingeniería Informática,1er. cuatrimestre,16:30-17:30,Jueves,FS,F,F1,2.4
+6,1º F Grado en Ingeniería Informática,1er. cuatrimestre,16:30-17:30,Jueves,FP,F,F2,2.6
+6,1º F Grado en Ingeniería Informática,1er. cuatrimestre,16:30-17:30,Viernes,CA,F,,0.5
+6,1º F Grado en Ingeniería Informática,1er. cuatrimestre,17:30-18:30,Lunes,FS,F,,0.5
+6,1º F Grado en Ingeniería Informática,1er. cuatrimestre,17:30-18:30,Martes,CA,F,,0.5
+6,1º F Grado en Ingeniería Informática,1er. cuatrimestre,17:30-18:30,Miércoles,FP,F,,0.5
+6,1º F Grado en Ingeniería Informática,1er. cuatrimestre,17:30-18:30,Jueves,CA,F,,0.5
+6,1º F Grado en Ingeniería Informática,1er. cuatrimestre,17:30-18:30,Viernes,CA,F,F1,3.1
+6,1º F Grado en Ingeniería Informática,1er. cuatrimestre,17:30-18:30,Viernes,FFT,F,F2,3.10
+6,1º F Grado en Ingeniería Informática,1er. cuatrimestre,18:30-19:30,Lunes,FS,F,,0.5
+6,1º F Grado en Ingeniería Informática,1er. cuatrimestre,18:30-19:30,Martes,ALEM,F,,0.5
+6,1º F Grado en Ingeniería Informática,1er. cuatrimestre,18:30-19:30,Miércoles,FP,F,,0.5
+6,1º F Grado en Ingeniería Informática,1er. cuatrimestre,18:30-19:30,Jueves,ALEM,F,,0.5
+6,1º F Grado en Ingeniería Informática,1er. cuatrimestre,18:30-19:30,Viernes,ALEM,F,F1,1.6
+6,1º F Grado en Ingeniería Informática,1er. cuatrimestre,18:30-19:30,Viernes,FFT,F,F2,3.10
+6,1º F Grado en Ingeniería Informática,2º cuatrimestre,15:30-16:30,Lunes,ES,F,F1,2.8
+6,1º F Grado en Ingeniería Informática,2º cuatrimestre,15:30-16:30,Lunes,TOC,F,F2,3.8
+6,1º F Grado en Ingeniería Informática,2º cuatrimestre,15:30-16:30,Martes,MP,F,F1,2.1
+6,1º F Grado en Ingeniería Informática,2º cuatrimestre,15:30-16:30,Martes,LMD,F,F2,1.8
+6,1º F Grado en Ingeniería Informática,2º cuatrimestre,15:30-16:30,Miércoles,LMD,F,,0.5
+6,1º F Grado en Ingeniería Informática,2º cuatrimestre,15:30-16:30,Jueves,MP,F,,0.5
+6,1º F Grado en Ingeniería Informática,2º cuatrimestre,15:30-16:30,Viernes,TOC,F,F1,3.8
+6,1º F Grado en Ingeniería Informática,2º cuatrimestre,15:30-16:30,Viernes,MP,F,F2,2.1
+6,1º F Grado en Ingeniería Informática,2º cuatrimestre,16:30-17:30,Lunes,LMD,F,F1,1.8
+6,1º F Grado en Ingeniería Informática,2º cuatrimestre,16:30-17:30,Lunes,TOC,F,F2,3.8
+6,1º F Grado en Ingeniería Informática,2º cuatrimestre,16:30-17:30,Martes,MP,F,F1,2.1
+6,1º F Grado en Ingeniería Informática,2º cuatrimestre,16:30-17:30,Martes,ES,F,F2,2.8
+6,1º F Grado en Ingeniería Informática,2º cuatrimestre,16:30-17:30,Miércoles,LMD,F,,0.5
+6,1º F Grado en Ingeniería Informática,2º cuatrimestre,16:30-17:30,Jueves,MP,F,,0.5
+6,1º F Grado en Ingeniería Informática,2º cuatrimestre,16:30-17:30,Viernes,TOC,F,F1,3.8
+6,1º F Grado en Ingeniería Informática,2º cuatrimestre,16:30-17:30,Viernes,MP,F,F2,2.1
+6,1º F Grado en Ingeniería Informática,2º cuatrimestre,17:30-18:30,Lunes,IES,F,,0.5
+6,1º F Grado en Ingeniería Informática,2º cuatrimestre,17:30-18:30,Martes,ES,F,,0.5
+6,1º F Grado en Ingeniería Informática,2º cuatrimestre,17:30-18:30,Miércoles,ES,F,,0.5
+6,1º F Grado en Ingeniería Informática,2º cuatrimestre,17:30-18:30,Jueves,IES,F,,0.5
+6,1º F Grado en Ingeniería Informática,2º cuatrimestre,17:30-18:30,Viernes,TOC,F,,0.5
+6,1º F Grado en Ingeniería Informática,2º cuatrimestre,18:30-19:30,Lunes,IES,F,,0.5
+6,1º F Grado en Ingeniería Informática,2º cuatrimestre,18:30-19:30,Martes,LMD,F,,0.5
+6,1º F Grado en Ingeniería Informática,2º cuatrimestre,18:30-19:30,Miércoles,ES,F,,0.5
+6,1º F Grado en Ingeniería Informática,2º cuatrimestre,18:30-19:30,Jueves,IES,F,,0.5
+6,1º F Grado en Ingeniería Informática,2º cuatrimestre,18:30-19:30,Viernes,TOC,F,,0.5
+7,2º A Grado en Ingeniería Informática,1er. cuatrimestre,9:30-10:30,Lunes,EC,A,A1,2.9
+7,2º A Grado en Ingeniería Informática,1er. cuatrimestre,9:30-10:30,Lunes,PDOO,A,A3,2.4
+7,2º A Grado en Ingeniería Informática,1er. cuatrimestre,9:30-10:30,Martes,EC,A,A2,2.9
+7,2º A Grado en Ingeniería Informática,1er. cuatrimestre,9:30-10:30,Martes,SCD,A,A3,3.5
+7,2º A Grado en Ingeniería Informática,1er. cuatrimestre,9:30-10:30,Miércoles,PDOO,A,A1,2.4
+7,2º A Grado en Ingeniería Informática,1er. cuatrimestre,9:30-10:30,Miércoles,SO,A,A2,2.1
+7,2º A Grado en Ingeniería Informática,1er. cuatrimestre,9:30-10:30,Jueves,SCD,A,A1,2.1
+7,2º A Grado en Ingeniería Informática,1er. cuatrimestre,9:30-10:30,Jueves,PDOO,A,A2,2.4
+7,2º A Grado en Ingeniería Informática,1er. cuatrimestre,9:30-10:30,Jueves,SO,A,A3,2.3
+7,2º A Grado en Ingeniería Informática,1er. cuatrimestre,9:30-10:30,Viernes,SO,A,A1,2.4
+7,2º A Grado en Ingeniería Informática,1er. cuatrimestre,9:30-10:30,Viernes,SCD,A,A2,3.3
+7,2º A Grado en Ingeniería Informática,1er. cuatrimestre,9:30-10:30,Viernes,EC,A,A3,2.9
+7,2º A Grado en Ingeniería Informática,1er. cuatrimestre,10:30-11:30,Lunes,EC,A,A1,2.9
+7,2º A Grado en Ingeniería Informática,1er. cuatrimestre,10:30-11:30,Lunes,ED,A,A2,2.2
+7,2º A Grado en Ingeniería Informática,1er. cuatrimestre,10:30-11:30,Lunes,PDOO,A,A3,2.4
+7,2º A Grado en Ingeniería Informática,1er. cuatrimestre,10:30-11:30,Martes,ED,A,A1,2.4
+7,2º A Grado en Ingeniería Informática,1er. cuatrimestre,10:30-11:30,Martes,EC,A,A2,2.9
+7,2º A Grado en Ingeniería Informática,1er. cuatrimestre,10:30-11:30,Martes,SCD,A,A3,3.5
+7,2º A Grado en Ingeniería Informática,1er. cuatrimestre,10:30-11:30,Miércoles,PDOO,A,A1,2.4
+7,2º A Grado en Ingeniería Informática,1er. cuatrimestre,10:30-11:30,Miércoles,SO,A,A2,2.1
+7,2º A Grado en Ingeniería Informática,1er. cuatrimestre,10:30-11:30,Miércoles,ED,A,A3,2.6
+7,2º A Grado en Ingeniería Informática,1er. cuatrimestre,10:30-11:30,Jueves,SCD,A,A1,2.1
+7,2º A Grado en Ingeniería Informática,1er. cuatrimestre,10:30-11:30,Jueves,PDOO,A,A2,2.4
+7,2º A Grado en Ingeniería Informática,1er. cuatrimestre,10:30-11:30,Jueves,SO,A,A3,2.3
+7,2º A Grado en Ingeniería Informática,1er. cuatrimestre,10:30-11:30,Viernes,SO,A,A1,2.4
+7,2º A Grado en Ingeniería Informática,1er. cuatrimestre,10:30-11:30,Viernes,SCD,A,A2,3.3
+7,2º A Grado en Ingeniería Informática,1er. cuatrimestre,10:30-11:30,Viernes,EC,A,A3,2.9
+7,2º A Grado en Ingeniería Informática,1er. cuatrimestre,11:30-12:30,Lunes,ED,A,,0.2
+7,2º A Grado en Ingeniería Informática,1er. cuatrimestre,11:30-12:30,Martes,PDOO,A,,0.2
+7,2º A Grado en Ingeniería Informática,1er. cuatrimestre,11:30-12:30,Miércoles,SCD,A,,0.2
+7,2º A Grado en Ingeniería Informática,1er. cuatrimestre,11:30-12:30,Jueves,EC,A,,0.2
+7,2º A Grado en Ingeniería Informática,1er. cuatrimestre,11:30-12:30,Viernes,SO,A,,0.2
+7,2º A Grado en Ingeniería Informática,1er. cuatrimestre,12:30-13:30,Lunes,ED,A,,0.2
+7,2º A Grado en Ingeniería Informática,1er. cuatrimestre,12:30-13:30,Martes,PDOO,A,,0.2
+7,2º A Grado en Ingeniería Informática,1er. cuatrimestre,12:30-13:30,Miércoles,SCD,A,,0.2
+7,2º A Grado en Ingeniería Informática,1er. cuatrimestre,12:30-13:30,Jueves,EC,A,,0.2
+7,2º A Grado en Ingeniería Informática,1er. cuatrimestre,12:30-13:30,Viernes,SO,A,,0.2
+7,2º A Grado en Ingeniería Informática,1er. cuatrimestre,13:30-14:30,Viernes,ED,A,,0.2
+7,2º A Grado en Ingeniería Informática,2º cuatrimestre,9:30-10:30,Lunes,IA,A,,0.3
+7,2º A Grado en Ingeniería Informática,2º cuatrimestre,9:30-10:30,Martes,AC,A,,0.3
+7,2º A Grado en Ingeniería Informática,2º cuatrimestre,9:30-10:30,Miércoles,FIS,A,,0.3
+7,2º A Grado en Ingeniería Informática,2º cuatrimestre,9:30-10:30,Jueves,ALG,A,,0.3
+7,2º A Grado en Ingeniería Informática,2º cuatrimestre,9:30-10:30,Viernes,ALG,A,,0.3
+7,2º A Grado en Ingeniería Informática,2º cuatrimestre,10:30-11:30,Lunes,IA,A,,0.3
+7,2º A Grado en Ingeniería Informática,2º cuatrimestre,10:30-11:30,Martes,AC,A,,0.3
+7,2º A Grado en Ingeniería Informática,2º cuatrimestre,10:30-11:30,Miércoles,FIS,A,,0.3
+7,2º A Grado en Ingeniería Informática,2º cuatrimestre,10:30-11:30,Jueves,ALG,A,,0.3
+7,2º A Grado en Ingeniería Informática,2º cuatrimestre,10:30-11:30,Viernes,FBD,A,,0.3
+7,2º A Grado en Ingeniería Informática,2º cuatrimestre,11:30-12:30,Lunes,FBD,A,A1,2.8
+7,2º A Grado en Ingeniería Informática,2º cuatrimestre,11:30-12:30,Lunes,IA,A,A2,2.1
+7,2º A Grado en Ingeniería Informática,2º cuatrimestre,11:30-12:30,Lunes,FIS,A,A3,3.3
+7,2º A Grado en Ingeniería Informática,2º cuatrimestre,11:30-12:30,Martes,FIS,A,A1,2.2
+7,2º A Grado en Ingeniería Informática,2º cuatrimestre,11:30-12:30,Martes,AC,A,A2,2.9
+7,2º A Grado en Ingeniería Informática,2º cuatrimestre,11:30-12:30,Martes,FBD,A,A3,2.8
+7,2º A Grado en Ingeniería Informática,2º cuatrimestre,11:30-12:30,Miércoles,AC,A,A1,3.7
+7,2º A Grado en Ingeniería Informática,2º cuatrimestre,11:30-12:30,Miércoles,FBD,A,A2,2.8
+7,2º A Grado en Ingeniería Informática,2º cuatrimestre,11:30-12:30,Miércoles,IA,A,A3,3.5
+7,2º A Grado en Ingeniería Informática,2º cuatrimestre,11:30-12:30,Jueves,IA,A,A1,2.1
+7,2º A Grado en Ingeniería Informática,2º cuatrimestre,11:30-12:30,Jueves,ALG,A,A2,2.3
+7,2º A Grado en Ingeniería Informática,2º cuatrimestre,11:30-12:30,Jueves,AC,A,A3,3.7
+7,2º A Grado en Ingeniería Informática,2º cuatrimestre,11:30-12:30,Viernes,ALG,A,A1,3.1
+7,2º A Grado en Ingeniería Informática,2º cuatrimestre,11:30-12:30,Viernes,FIS,A,A2,3.3
+7,2º A Grado en Ingeniería Informática,2º cuatrimestre,11:30-12:30,Viernes,FBD,A,A3,0.3
+7,2º A Grado en Ingeniería Informática,2º cuatrimestre,12:30-13:30,Lunes,FBD,A,A1,2.8
+7,2º A Grado en Ingeniería Informática,2º cuatrimestre,12:30-13:30,Lunes,IA,A,A2,2.1
+7,2º A Grado en Ingeniería Informática,2º cuatrimestre,12:30-13:30,Lunes,FIS,A,A3,3.3
+7,2º A Grado en Ingeniería Informática,2º cuatrimestre,12:30-13:30,Martes,FIS,A,A1,2.2
+7,2º A Grado en Ingeniería Informática,2º cuatrimestre,12:30-13:30,Martes,AC,A,A2,2.9
+7,2º A Grado en Ingeniería Informática,2º cuatrimestre,12:30-13:30,Martes,FBD,A,A3,2.8
+7,2º A Grado en Ingeniería Informática,2º cuatrimestre,12:30-13:30,Miércoles,AC,A,A1,3.7
+7,2º A Grado en Ingeniería Informática,2º cuatrimestre,12:30-13:30,Miércoles,FBD,A,A2,2.8
+7,2º A Grado en Ingeniería Informática,2º cuatrimestre,12:30-13:30,Miércoles,IA,A,A3,3.5
+7,2º A Grado en Ingeniería Informática,2º cuatrimestre,12:30-13:30,Jueves,IA,A,A1,2.1
+7,2º A Grado en Ingeniería Informática,2º cuatrimestre,12:30-13:30,Jueves,FBD,A,A2,0.3
+7,2º A Grado en Ingeniería Informática,2º cuatrimestre,12:30-13:30,Jueves,AC,A,A3,3.7
+7,2º A Grado en Ingeniería Informática,2º cuatrimestre,12:30-13:30,Viernes,FBD,A,A1,0.3
+7,2º A Grado en Ingeniería Informática,2º cuatrimestre,12:30-13:30,Viernes,FIS,A,A2,3.3
+7,2º A Grado en Ingeniería Informática,2º cuatrimestre,12:30-13:30,Viernes,ALG,A,A3,3.1
+8,2º B Grado en Ingeniería Informática,1er. cuatrimestre,8:30-9:30,Miércoles,ED,B,,0.2
+8,2º B Grado en Ingeniería Informática,1er. cuatrimestre,9:30-10:30,Lunes,SCD,B,,0.2
+8,2º B Grado en Ingeniería Informática,1er. cuatrimestre,9:30-10:30,Martes,SO,B,,0.2
+8,2º B Grado en Ingeniería Informática,1er. cuatrimestre,9:30-10:30,Miércoles,SO,B,,0.2
+8,2º B Grado en Ingeniería Informática,1er. cuatrimestre,9:30-10:30,Jueves,ED,B,,0.2
+8,2º B Grado en Ingeniería Informática,1er. cuatrimestre,9:30-10:30,Viernes,EC,B,,0.2
+8,2º B Grado en Ingeniería Informática,1er. cuatrimestre,10:30-11:30,Lunes,SCD,B,,0.2
+8,2º B Grado en Ingeniería Informática,1er. cuatrimestre,10:30-11:30,Martes,PDOO,B,,0.2
+8,2º B Grado en Ingeniería Informática,1er. cuatrimestre,10:30-11:30,Miércoles,PDOO,B,,0.2
+8,2º B Grado en Ingeniería Informática,1er. cuatrimestre,10:30-11:30,Jueves,ED,B,,0.2
+8,2º B Grado en Ingeniería Informática,1er. cuatrimestre,10:30-11:30,Viernes,EC,B,,0.2
+8,2º B Grado en Ingeniería Informática,1er. cuatrimestre,11:30-12:30,Lunes,SO,B,B1,2.3
+8,2º B Grado en Ingeniería Informática,1er. cuatrimestre,11:30-12:30,Lunes,SCD,B,B2,3.5
+8,2º B Grado en Ingeniería Informática,1er. cuatrimestre,11:30-12:30,Lunes,ED,B,B3,2.2
+8,2º B Grado en Ingeniería Informática,1er. cuatrimestre,11:30-12:30,Martes,PDOO,B,B1,3.1
+8,2º B Grado en Ingeniería Informática,1er. cuatrimestre,11:30-12:30,Martes,SO,B,B2,2.1
+8,2º B Grado en Ingeniería Informática,1er. cuatrimestre,11:30-12:30,Martes,EC,B,B3,2.9
+8,2º B Grado en Ingeniería Informática,1er. cuatrimestre,11:30-12:30,Miércoles,ED,B,B1,2.6
+8,2º B Grado en Ingeniería Informática,1er. cuatrimestre,11:30-12:30,Miércoles,PDOO,B,B2,2.4
+8,2º B Grado en Ingeniería Informática,1er. cuatrimestre,11:30-12:30,Miércoles,SCD,B,B3,3.1
+8,2º B Grado en Ingeniería Informática,1er. cuatrimestre,11:30-12:30,Jueves,EC,B,B1,2.9
+8,2º B Grado en Ingeniería Informática,1er. cuatrimestre,11:30-12:30,Jueves,ED,B,B2,2.3
+8,2º B Grado en Ingeniería Informática,1er. cuatrimestre,11:30-12:30,Jueves,PDOO,B,B3,2.4
+8,2º B Grado en Ingeniería Informática,1er. cuatrimestre,11:30-12:30,Viernes,SCD,B,B1,2.4
+8,2º B Grado en Ingeniería Informática,1er. cuatrimestre,11:30-12:30,Viernes,EC,B,B2,2.9
+8,2º B Grado en Ingeniería Informática,1er. cuatrimestre,11:30-12:30,Viernes,SO,B,B3,2.3
+8,2º B Grado en Ingeniería Informática,1er. cuatrimestre,12:30-13:30,Lunes,SO,B,B1,2.3
+8,2º B Grado en Ingeniería Informática,1er. cuatrimestre,12:30-13:30,Lunes,SCD,B,B2,3.5
+8,2º B Grado en Ingeniería Informática,1er. cuatrimestre,12:30-13:30,Martes,PDOO,B,B1,3.1
+8,2º B Grado en Ingeniería Informática,1er. cuatrimestre,12:30-13:30,Martes,SO,B,B2,2.1
+8,2º B Grado en Ingeniería Informática,1er. cuatrimestre,12:30-13:30,Martes,EC,B,B3,2.9
+8,2º B Grado en Ingeniería Informática,1er. cuatrimestre,12:30-13:30,Miércoles,PDOO,B,B2,2.4
+8,2º B Grado en Ingeniería Informática,1er. cuatrimestre,12:30-13:30,Miércoles,SCD,B,B3,3.1
+8,2º B Grado en Ingeniería Informática,1er. cuatrimestre,12:30-13:30,Jueves,EC,B,B1,2.9
+8,2º B Grado en Ingeniería Informática,1er. cuatrimestre,12:30-13:30,Jueves,PDOO,B,B3,2.4
+8,2º B Grado en Ingeniería Informática,1er. cuatrimestre,12:30-13:30,Viernes,SCD,B,B1,2.4
+8,2º B Grado en Ingeniería Informática,1er. cuatrimestre,12:30-13:30,Viernes,EC,B,B2,2.9
+8,2º B Grado en Ingeniería Informática,1er. cuatrimestre,12:30-13:30,Viernes,SO,B,B3,2.3
+8,2º B Grado en Ingeniería Informática,2º cuatrimestre,9:30-10:30,Lunes,FBD,B,B1,3.1
+8,2º B Grado en Ingeniería Informática,2º cuatrimestre,9:30-10:30,Lunes,AC,B,B2,2.9
+8,2º B Grado en Ingeniería Informática,2º cuatrimestre,9:30-10:30,Martes,AC,B,B1,2.9
+8,2º B Grado en Ingeniería Informática,2º cuatrimestre,9:30-10:30,Martes,IA,B,B2,2.1
+8,2º B Grado en Ingeniería Informática,2º cuatrimestre,9:30-10:30,Martes,FBD,B,B3,2.6
+8,2º B Grado en Ingeniería Informática,2º cuatrimestre,9:30-10:30,Miércoles,FIS,B,B1,2.1
+8,2º B Grado en Ingeniería Informática,2º cuatrimestre,9:30-10:30,Miércoles,FBD,B,B2,2.6
+8,2º B Grado en Ingeniería Informática,2º cuatrimestre,9:30-10:30,Miércoles,IA,B,B3,3.1
+8,2º B Grado en Ingeniería Informática,2º cuatrimestre,9:30-10:30,Jueves,IA,B,B1,2.1
+8,2º B Grado en Ingeniería Informática,2º cuatrimestre,9:30-10:30,Jueves,FBD,B,B2,0.6
+8,2º B Grado en Ingeniería Informática,2º cuatrimestre,9:30-10:30,Jueves,AC,B,B3,2.9
+8,2º B Grado en Ingeniería Informática,2º cuatrimestre,9:30-10:30,Viernes,ALG,B,B1,3.1
+8,2º B Grado en Ingeniería Informática,2º cuatrimestre,9:30-10:30,Viernes,FIS,B,B2,2.1
+8,2º B Grado en Ingeniería Informática,2º cuatrimestre,9:30-10:30,Viernes,FBD,B,B3,1.5/2.3
+8,2º B Grado en Ingeniería Informática,2º cuatrimestre,10:30-11:30,Lunes,FBD,B,B1,3.1
+8,2º B Grado en Ingeniería Informática,2º cuatrimestre,10:30-11:30,Lunes,AC,B,B2,2.9
+8,2º B Grado en Ingeniería Informática,2º cuatrimestre,10:30-11:30,Martes,AC,B,B1,2.9
+8,2º B Grado en Ingeniería Informática,2º cuatrimestre,10:30-11:30,Martes,IA,B,B2,2.1
+8,2º B Grado en Ingeniería Informática,2º cuatrimestre,10:30-11:30,Martes,FBD,B,B3,2.6
+8,2º B Grado en Ingeniería Informática,2º cuatrimestre,10:30-11:30,Miércoles,FIS,B,B1,2.1
+8,2º B Grado en Ingeniería Informática,2º cuatrimestre,10:30-11:30,Miércoles,FBD,B,B2,2.6
+8,2º B Grado en Ingeniería Informática,2º cuatrimestre,10:30-11:30,Miércoles,IA,B,B3,3.1
+8,2º B Grado en Ingeniería Informática,2º cuatrimestre,10:30-11:30,Jueves,IA,B,B1,2.1
+8,2º B Grado en Ingeniería Informática,2º cuatrimestre,10:30-11:30,Jueves,ALG,B,B2,3.1
+8,2º B Grado en Ingeniería Informática,2º cuatrimestre,10:30-11:30,Jueves,AC,B,B3,2.9
+8,2º B Grado en Ingeniería Informática,2º cuatrimestre,10:30-11:30,Viernes,FBD,B,B1,1.5/2.3
+8,2º B Grado en Ingeniería Informática,2º cuatrimestre,10:30-11:30,Viernes,FIS,B,B2,2.1
+8,2º B Grado en Ingeniería Informática,2º cuatrimestre,10:30-11:30,Viernes,ALG,B,B3,3.1
+8,2º B Grado en Ingeniería Informática,2º cuatrimestre,11:30-12:30,Lunes,ALG,B,,0.7
+8,2º B Grado en Ingeniería Informática,2º cuatrimestre,11:30-12:30,Martes,IA,B,,0.7
+8,2º B Grado en Ingeniería Informática,2º cuatrimestre,11:30-12:30,Miércoles,FIS,B,,0.7
+8,2º B Grado en Ingeniería Informática,2º cuatrimestre,11:30-12:30,Jueves,AC,B,,0.7
+8,2º B Grado en Ingeniería Informática,2º cuatrimestre,11:30-12:30,Viernes,ALG,B,,0.7
+8,2º B Grado en Ingeniería Informática,2º cuatrimestre,12:30-13:30,Lunes,FBD,B,,0.7
+8,2º B Grado en Ingeniería Informática,2º cuatrimestre,12:30-13:30,Martes,IA,B,,0.7
+8,2º B Grado en Ingeniería Informática,2º cuatrimestre,12:30-13:30,Miércoles,FIS,B,,0.7
+8,2º B Grado en Ingeniería Informática,2º cuatrimestre,12:30-13:30,Jueves,AC,B,,0.7
+8,2º B Grado en Ingeniería Informática,2º cuatrimestre,12:30-13:30,Viernes,ALG,B,,0.7
+9,2º C Grado en Ingeniería Informática,1er. cuatrimestre,8:30-9:30,Miércoles,SO,C,C1,2.3
+9,2º C Grado en Ingeniería Informática,1er. cuatrimestre,8:30-9:30,Miércoles,PDOO,C,C2,2.6
+9,2º C Grado en Ingeniería Informática,1er. cuatrimestre,9:30-10:30,Lunes,EC,C,,0.3
+9,2º C Grado en Ingeniería Informática,1er. cuatrimestre,9:30-10:30,Martes,EC,C,C2,3.3
+9,2º C Grado en Ingeniería Informática,1er. cuatrimestre,9:30-10:30,Martes,SCD,C,C3,2.1
+9,2º C Grado en Ingeniería Informática,1er. cuatrimestre,9:30-10:30,Miércoles,SO,C,C1,2.3
+9,2º C Grado en Ingeniería Informática,1er. cuatrimestre,9:30-10:30,Miércoles,PDOO,C,C2,2.6
+9,2º C Grado en Ingeniería Informática,1er. cuatrimestre,9:30-10:30,Miércoles,ED,C,C3,3.5
+9,2º C Grado en Ingeniería Informática,1er. cuatrimestre,9:30-10:30,Jueves,ED,C,,0.3
+9,2º C Grado en Ingeniería Informática,1er. cuatrimestre,9:30-10:30,Viernes,SO,C,,0.3
+9,2º C Grado en Ingeniería Informática,1er. cuatrimestre,10:30-11:30,Lunes,EC,C,,0.3
+9,2º C Grado en Ingeniería Informática,1er. cuatrimestre,10:30-11:30,Martes,ED,C,C1,2.6
+9,2º C Grado en Ingeniería Informática,1er. cuatrimestre,10:30-11:30,Martes,EC,C,C2,3.3
+9,2º C Grado en Ingeniería Informática,1er. cuatrimestre,10:30-11:30,Martes,SCD,C,C3,2.1
+9,2º C Grado en Ingeniería Informática,1er. cuatrimestre,10:30-11:30,Miércoles,PDOO,C,,0.3
+9,2º C Grado en Ingeniería Informática,1er. cuatrimestre,10:30-11:30,Jueves,ED,C,,0.3
+9,2º C Grado en Ingeniería Informática,1er. cuatrimestre,10:30-11:30,Viernes,ED,C,,0.3
+9,2º C Grado en Ingeniería Informática,1er. cuatrimestre,11:30-12:30,Lunes,EC,C,C1,2.9
+9,2º C Grado en Ingeniería Informática,1er. cuatrimestre,11:30-12:30,Lunes,SCD,C,C2,3.1
+9,2º C Grado en Ingeniería Informática,1er. cuatrimestre,11:30-12:30,Lunes,SO,C,C3,3.2
+9,2º C Grado en Ingeniería Informática,1er. cuatrimestre,11:30-12:30,Martes,SCD,C,,0.3
+9,2º C Grado en Ingeniería Informática,1er. cuatrimestre,11:30-12:30,Miércoles,PDOO,C,,0.3
+9,2º C Grado en Ingeniería Informática,1er. cuatrimestre,11:30-12:30,Jueves,SCD,C,C1,2.1
+9,2º C Grado en Ingeniería Informática,1er. cuatrimestre,11:30-12:30,Jueves,SO,C,C2,2.2
+9,2º C Grado en Ingeniería Informática,1er. cuatrimestre,11:30-12:30,Jueves,PDOO,C,C3,3.3
+9,2º C Grado en Ingeniería Informática,1er. cuatrimestre,11:30-12:30,Viernes,PDOO,C,C1,3.8
+9,2º C Grado en Ingeniería Informática,1er. cuatrimestre,11:30-12:30,Viernes,ED,C,C2,3.7
+9,2º C Grado en Ingeniería Informática,1er. cuatrimestre,11:30-12:30,Viernes,EC,C,C3,3.3
+9,2º C Grado en Ingeniería Informática,1er. cuatrimestre,12:30-13:30,Lunes,EC,C,C1,2.9
+9,2º C Grado en Ingeniería Informática,1er. cuatrimestre,12:30-13:30,Lunes,SCD,C,C2,3.1
+9,2º C Grado en Ingeniería Informática,1er. cuatrimestre,12:30-13:30,Lunes,SO,C,C3,3.2
+9,2º C Grado en Ingeniería Informática,1er. cuatrimestre,12:30-13:30,Martes,SCD,C,,0.3
+9,2º C Grado en Ingeniería Informática,1er. cuatrimestre,12:30-13:30,Miércoles,SO,C,,0.3
+9,2º C Grado en Ingeniería Informática,1er. cuatrimestre,12:30-13:30,Jueves,SCD,C,C1,2.1
+9,2º C Grado en Ingeniería Informática,1er. cuatrimestre,12:30-13:30,Jueves,SO,C,C2,2.2
+9,2º C Grado en Ingeniería Informática,1er. cuatrimestre,12:30-13:30,Jueves,PDOO,C,C3,3.3
+9,2º C Grado en Ingeniería Informática,1er. cuatrimestre,12:30-13:30,Viernes,PDOO,C,C1,3.8
+9,2º C Grado en Ingeniería Informática,1er. cuatrimestre,12:30-13:30,Viernes,EC,C,C3,3.3
+9,2º C Grado en Ingeniería Informática,2º cuatrimestre,9:30-10:30,Lunes,FBD,C,,0.7
+9,2º C Grado en Ingeniería Informática,2º cuatrimestre,9:30-10:30,Martes,ALG,C,,0.7
+9,2º C Grado en Ingeniería Informática,2º cuatrimestre,9:30-10:30,Miércoles,IA,C,,0.7
+9,2º C Grado en Ingeniería Informática,2º cuatrimestre,9:30-10:30,Jueves,AC,C,,0.7
+9,2º C Grado en Ingeniería Informática,2º cuatrimestre,9:30-10:30,Viernes,FIS,C,,0.7
+9,2º C Grado en Ingeniería Informática,2º cuatrimestre,10:30-11:30,Lunes,ALG,C,,0.7
+9,2º C Grado en Ingeniería Informática,2º cuatrimestre,10:30-11:30,Martes,ALG,C,,0.7
+9,2º C Grado en Ingeniería Informática,2º cuatrimestre,10:30-11:30,Miércoles,IA,C,,0.7
+9,2º C Grado en Ingeniería Informática,2º cuatrimestre,10:30-11:30,Jueves,AC,C,,0.7
+9,2º C Grado en Ingeniería Informática,2º cuatrimestre,10:30-11:30,Viernes,FIS,C,,0.7
+9,2º C Grado en Ingeniería Informática,2º cuatrimestre,11:30-12:30,Lunes,FBD,C,C1,0.3
+9,2º C Grado en Ingeniería Informática,2º cuatrimestre,11:30-12:30,Lunes,AC,C,C2,3.9
+9,2º C Grado en Ingeniería Informática,2º cuatrimestre,11:30-12:30,Martes,FBD,C,C1,1.7
+9,2º C Grado en Ingeniería Informática,2º cuatrimestre,11:30-12:30,Martes,IA,C,C2,3.1
+9,2º C Grado en Ingeniería Informática,2º cuatrimestre,11:30-12:30,Miércoles,AC,C,C1,2.9
+9,2º C Grado en Ingeniería Informática,2º cuatrimestre,11:30-12:30,Miércoles,FBD,C,C2,2.7
+9,2º C Grado en Ingeniería Informática,2º cuatrimestre,11:30-12:30,Jueves,FIS,C,C1,2.8
+9,2º C Grado en Ingeniería Informática,2º cuatrimestre,11:30-12:30,Jueves,ALG,C,C2,2.7
+9,2º C Grado en Ingeniería Informática,2º cuatrimestre,11:30-12:30,Jueves,AC,C,C3,2.9
+9,2º C Grado en Ingeniería Informática,2º cuatrimestre,11:30-12:30,Viernes,IA,C,C1,3.5
+9,2º C Grado en Ingeniería Informática,2º cuatrimestre,11:30-12:30,Viernes,FIS,C,C2,2.6
+9,2º C Grado en Ingeniería Informática,2º cuatrimestre,12:30-13:30,Lunes,ALG,C,C1,2.3
+9,2º C Grado en Ingeniería Informática,2º cuatrimestre,12:30-13:30,Lunes,AC,C,C2,
+9,2º C Grado en Ingeniería Informática,2º cuatrimestre,12:30-13:30,Martes,FBD,C,C1,1.7
+9,2º C Grado en Ingeniería Informática,2º cuatrimestre,12:30-13:30,Martes,IA,C,C2,3.1
+9,2º C Grado en Ingeniería Informática,2º cuatrimestre,12:30-13:30,Miércoles,AC,C,C1,2.9
+9,2º C Grado en Ingeniería Informática,2º cuatrimestre,12:30-13:30,Miércoles,FBD,C,C2,2.7
+9,2º C Grado en Ingeniería Informática,2º cuatrimestre,12:30-13:30,Jueves,FIS,C,C1,2.8
+9,2º C Grado en Ingeniería Informática,2º cuatrimestre,12:30-13:30,Jueves,FBD,C,C2,2.7
+9,2º C Grado en Ingeniería Informática,2º cuatrimestre,12:30-13:30,Jueves,AC,C,C3,2.9
+9,2º C Grado en Ingeniería Informática,2º cuatrimestre,12:30-13:30,Viernes,IA,C,C1,3.5
+9,2º C Grado en Ingeniería Informática,2º cuatrimestre,12:30-13:30,Viernes,FIS,C,C2,2.6
+10,2º D Grado en Ingeniería Informática,1er. cuatrimestre,15:30-16:30,Lunes,EC,D,D2,2.9
+10,2º D Grado en Ingeniería Informática,1er. cuatrimestre,15:30-16:30,Lunes,SCD,D,D3,2.2
+10,2º D Grado en Ingeniería Informática,1er. cuatrimestre,15:30-16:30,Martes,SO,D,D1,2.2
+10,2º D Grado en Ingeniería Informática,1er. cuatrimestre,15:30-16:30,Martes,PDOO,D,D2,2.4
+10,2º D Grado en Ingeniería Informática,1er. cuatrimestre,15:30-16:30,Martes,EC,D,D3,3.3
+10,2º D Grado en Ingeniería Informática,1er. cuatrimestre,15:30-16:30,Miércoles,PDOO,D,D1,2.6
+10,2º D Grado en Ingeniería Informática,1er. cuatrimestre,15:30-16:30,Miércoles,SO,D,D2,3.3
+10,2º D Grado en Ingeniería Informática,1er. cuatrimestre,15:30-16:30,Jueves,EC,D,D1,2.9
+10,2º D Grado en Ingeniería Informática,1er. cuatrimestre,15:30-16:30,Jueves,SCD,D,D2,2.1
+10,2º D Grado en Ingeniería Informática,1er. cuatrimestre,15:30-16:30,Jueves,PDOO,D,D3,3.5
+10,2º D Grado en Ingeniería Informática,1er. cuatrimestre,15:30-16:30,Viernes,SCD,D,D1,3.2
+10,2º D Grado en Ingeniería Informática,1er. cuatrimestre,15:30-16:30,Viernes,SO,D,D3,2.1
+10,2º D Grado en Ingeniería Informática,1er. cuatrimestre,16:30-17:30,Lunes,ED,D,D1,2.3
+10,2º D Grado en Ingeniería Informática,1er. cuatrimestre,16:30-17:30,Lunes,EC,D,D2,2.9
+10,2º D Grado en Ingeniería Informática,1er. cuatrimestre,16:30-17:30,Lunes,SCD,D,D3,2.2
+10,2º D Grado en Ingeniería Informática,1er. cuatrimestre,16:30-17:30,Martes,SO,D,D1,2.2
+10,2º D Grado en Ingeniería Informática,1er. cuatrimestre,16:30-17:30,Martes,PDOO,D,D2,2.4
+10,2º D Grado en Ingeniería Informática,1er. cuatrimestre,16:30-17:30,Martes,EC,D,D3,3.3
+10,2º D Grado en Ingeniería Informática,1er. cuatrimestre,16:30-17:30,Miércoles,PDOO,D,D1,2.6
+10,2º D Grado en Ingeniería Informática,1er. cuatrimestre,16:30-17:30,Miércoles,SO,D,D2,3.3
+10,2º D Grado en Ingeniería Informática,1er. cuatrimestre,16:30-17:30,Miércoles,ED,D,D3,3.9
+10,2º D Grado en Ingeniería Informática,1er. cuatrimestre,16:30-17:30,Jueves,EC,D,D1,2.9
+10,2º D Grado en Ingeniería Informática,1er. cuatrimestre,16:30-17:30,Jueves,SCD,D,D2,2.1
+10,2º D Grado en Ingeniería Informática,1er. cuatrimestre,16:30-17:30,Jueves,PDOO,D,D3,3.5
+10,2º D Grado en Ingeniería Informática,1er. cuatrimestre,16:30-17:30,Viernes,SCD,D,D1,3.2
+10,2º D Grado en Ingeniería Informática,1er. cuatrimestre,16:30-17:30,Viernes,ED,D,D2,2.4
+10,2º D Grado en Ingeniería Informática,1er. cuatrimestre,16:30-17:30,Viernes,SO,D,D3,2.1
+10,2º D Grado en Ingeniería Informática,1er. cuatrimestre,17:30-18:30,Lunes,EC,D,,0.7
+10,2º D Grado en Ingeniería Informática,1er. cuatrimestre,17:30-18:30,Martes,PDOO,D,,0.7
+10,2º D Grado en Ingeniería Informática,1er. cuatrimestre,17:30-18:30,Miércoles,SO,D,,0.7
+10,2º D Grado en Ingeniería Informática,1er. cuatrimestre,17:30-18:30,Jueves,ED,D,,0.7
+10,2º D Grado en Ingeniería Informática,1er. cuatrimestre,17:30-18:30,Viernes,ED,D,,0.7
+10,2º D Grado en Ingeniería Informática,1er. cuatrimestre,18:30-19:30,Lunes,EC,D,,0.7
+10,2º D Grado en Ingeniería Informática,1er. cuatrimestre,18:30-19:30,Martes,PDOO,D,,0.7
+10,2º D Grado en Ingeniería Informática,1er. cuatrimestre,18:30-19:30,Miércoles,SO,D,,0.7
+10,2º D Grado en Ingeniería Informática,1er. cuatrimestre,18:30-19:30,Jueves,ED,D,,0.7
+10,2º D Grado en Ingeniería Informática,1er. cuatrimestre,18:30-19:30,Viernes,SCD,D,,0.7
+10,2º D Grado en Ingeniería Informática,1er. cuatrimestre,19:30-20:30,Viernes,SCD,D,,0.7
+10,2º D Grado en Ingeniería Informática,2º cuatrimestre,15:30-16:30,Lunes,IA,D,,0.8
+10,2º D Grado en Ingeniería Informática,2º cuatrimestre,15:30-16:30,Martes,ALG,D,,0.8
+10,2º D Grado en Ingeniería Informática,2º cuatrimestre,15:30-16:30,Miércoles,FIS,D,,0.8
+10,2º D Grado en Ingeniería Informática,2º cuatrimestre,15:30-16:30,Jueves,AC,D,,0.8
+10,2º D Grado en Ingeniería Informática,2º cuatrimestre,15:30-16:30,Viernes,FBD,D,,0.8
+10,2º D Grado en Ingeniería Informática,2º cuatrimestre,16:30-17:30,Lunes,IA,D,,0.8
+10,2º D Grado en Ingeniería Informática,2º cuatrimestre,16:30-17:30,Martes,ALG,D,,0.8
+10,2º D Grado en Ingeniería Informática,2º cuatrimestre,16:30-17:30,Miércoles,FIS,D,,0.8
+10,2º D Grado en Ingeniería Informática,2º cuatrimestre,16:30-17:30,Jueves,AC,D,,0.8
+10,2º D Grado en Ingeniería Informática,2º cuatrimestre,16:30-17:30,Viernes,ALG,D,,0.8
+10,2º D Grado en Ingeniería Informática,2º cuatrimestre,17:30-18:30,Lunes,FBD,D,D1,3.3
+10,2º D Grado en Ingeniería Informática,2º cuatrimestre,17:30-18:30,Lunes,ALG,D,D2,2.1
+10,2º D Grado en Ingeniería Informática,2º cuatrimestre,17:30-18:30,Martes,AC,D,D1,2.8
+10,2º D Grado en Ingeniería Informática,2º cuatrimestre,17:30-18:30,Martes,FBD,D,D2,2.7
+10,2º D Grado en Ingeniería Informática,2º cuatrimestre,17:30-18:30,Martes,IA,D,D3,2.1
+10,2º D Grado en Ingeniería Informática,2º cuatrimestre,17:30-18:30,Miércoles,FIS,D,D1,2.1
+10,2º D Grado en Ingeniería Informática,2º cuatrimestre,17:30-18:30,Miércoles,IA,D,D2,3.1
+10,2º D Grado en Ingeniería Informática,2º cuatrimestre,17:30-18:30,Miércoles,FBD,D,D3,2.8
+10,2º D Grado en Ingeniería Informática,2º cuatrimestre,17:30-18:30,Jueves,IA,D,D1,3.1
+10,2º D Grado en Ingeniería Informática,2º cuatrimestre,17:30-18:30,Jueves,AC,D,D2,2.9
+10,2º D Grado en Ingeniería Informática,2º cuatrimestre,17:30-18:30,Jueves,ALG,D,D3,2.1
+10,2º D Grado en Ingeniería Informática,2º cuatrimestre,17:30-18:30,Viernes,FBD,D,D1,1.3
+10,2º D Grado en Ingeniería Informática,2º cuatrimestre,17:30-18:30,Viernes,FIS,D,D2,2.1
+10,2º D Grado en Ingeniería Informática,2º cuatrimestre,17:30-18:30,Viernes,AC,D,D3,2.3
+10,2º D Grado en Ingeniería Informática,2º cuatrimestre,18:30-19:30,Lunes,ALG,D,D1,2.1
+10,2º D Grado en Ingeniería Informática,2º cuatrimestre,18:30-19:30,Lunes,FBD,D,D2,3.3
+10,2º D Grado en Ingeniería Informática,2º cuatrimestre,18:30-19:30,Martes,AC,D,D1,2.8
+10,2º D Grado en Ingeniería Informática,2º cuatrimestre,18:30-19:30,Martes,FBD,D,D2,2.7
+10,2º D Grado en Ingeniería Informática,2º cuatrimestre,18:30-19:30,Martes,IA,D,D3,2.1
+10,2º D Grado en Ingeniería Informática,2º cuatrimestre,18:30-19:30,Miércoles,FIS,D,D1,2.1
+10,2º D Grado en Ingeniería Informática,2º cuatrimestre,18:30-19:30,Miércoles,IA,D,D2,3.1
+10,2º D Grado en Ingeniería Informática,2º cuatrimestre,18:30-19:30,Miércoles,FBD,D,D3,2.8
+10,2º D Grado en Ingeniería Informática,2º cuatrimestre,18:30-19:30,Jueves,IA,D,D1,3.1
+10,2º D Grado en Ingeniería Informática,2º cuatrimestre,18:30-19:30,Jueves,AC,D,D2,2.9
+10,2º D Grado en Ingeniería Informática,2º cuatrimestre,18:30-19:30,Jueves,FBD,D,D3,2.1
+10,2º D Grado en Ingeniería Informática,2º cuatrimestre,18:30-19:30,Viernes,FBD,D,D1,1.3
+10,2º D Grado en Ingeniería Informática,2º cuatrimestre,18:30-19:30,Viernes,FIS,D,D2,2.1
+10,2º D Grado en Ingeniería Informática,2º cuatrimestre,18:30-19:30,Viernes,AC,D,D3,2.3
+11,2º E Grado en Ingeniería Informática,1er. cuatrimestre,15:30-16:30,Lunes,PDOO,E,,0.7
+11,2º E Grado en Ingeniería Informática,1er. cuatrimestre,15:30-16:30,Martes,EC,E,,0.7
+11,2º E Grado en Ingeniería Informática,1er. cuatrimestre,15:30-16:30,Miércoles,ED,E,,0.7
+11,2º E Grado en Ingeniería Informática,1er. cuatrimestre,15:30-16:30,Jueves,SCD,E,,0.7
+11,2º E Grado en Ingeniería Informática,1er. cuatrimestre,15:30-16:30,Viernes,SO,E,,0.7
+11,2º E Grado en Ingeniería Informática,1er. cuatrimestre,16:30-17:30,Lunes,PDOO,E,,0.7
+11,2º E Grado en Ingeniería Informática,1er. cuatrimestre,16:30-17:30,Martes,EC,E,,0.7
+11,2º E Grado en Ingeniería Informática,1er. cuatrimestre,16:30-17:30,Miércoles,ED,E,,0.7
+11,2º E Grado en Ingeniería Informática,1er. cuatrimestre,16:30-17:30,Jueves,SCD,E,,0.7
+11,2º E Grado en Ingeniería Informática,1er. cuatrimestre,16:30-17:30,Viernes,SO,E,,0.7
+11,2º E Grado en Ingeniería Informática,1er. cuatrimestre,17:30-18:30,Lunes,PDOO,E,E1,3.1
+11,2º E Grado en Ingeniería Informática,1er. cuatrimestre,17:30-18:30,Lunes,ED,E,E2,3.3
+11,2º E Grado en Ingeniería Informática,1er. cuatrimestre,17:30-18:30,Martes,ED,E,E1,2.3
+11,2º E Grado en Ingeniería Informática,1er. cuatrimestre,17:30-18:30,Martes,EC,E,E2,3.3
+11,2º E Grado en Ingeniería Informática,1er. cuatrimestre,17:30-18:30,Martes,SO,E,E3,2.1
+11,2º E Grado en Ingeniería Informática,1er. cuatrimestre,17:30-18:30,Miércoles,EC,E,E1,3.3
+11,2º E Grado en Ingeniería Informática,1er. cuatrimestre,17:30-18:30,Miércoles,SO,E,E2,2.6
+11,2º E Grado en Ingeniería Informática,1er. cuatrimestre,17:30-18:30,Jueves,SO,E,E1,2.6
+11,2º E Grado en Ingeniería Informática,1er. cuatrimestre,17:30-18:30,Jueves,SCD,E,E2,3.3
+11,2º E Grado en Ingeniería Informática,1er. cuatrimestre,17:30-18:30,Viernes,SCD,E,E1,2.8
+11,2º E Grado en Ingeniería Informática,1er. cuatrimestre,17:30-18:30,Viernes,PDOO,E,E2,3.5
+11,2º E Grado en Ingeniería Informática,1er. cuatrimestre,18:30-19:30,Lunes,PDOO,E,E1,3.1
+11,2º E Grado en Ingeniería Informática,1er. cuatrimestre,18:30-19:30,Martes,EC,E,E2,3.3
+11,2º E Grado en Ingeniería Informática,1er. cuatrimestre,18:30-19:30,Martes,SO,E,E3,2.1
+11,2º E Grado en Ingeniería Informática,1er. cuatrimestre,18:30-19:30,Miércoles,EC,E,E1,3.3
+11,2º E Grado en Ingeniería Informática,1er. cuatrimestre,18:30-19:30,Miércoles,SO,E,E2,2.6
+11,2º E Grado en Ingeniería Informática,1er. cuatrimestre,18:30-19:30,Jueves,SO,E,E1,2.6
+11,2º E Grado en Ingeniería Informática,1er. cuatrimestre,18:30-19:30,Jueves,SCD,E,E2,3.3
+11,2º E Grado en Ingeniería Informática,1er. cuatrimestre,18:30-19:30,Viernes,SCD,E,E1,2.8
+11,2º E Grado en Ingeniería Informática,1er. cuatrimestre,18:30-19:30,Viernes,PDOO,E,E2,3.5
+11,2º E Grado en Ingeniería Informática,1er. cuatrimestre,19:30-20:30,Jueves,ED,E,,0.7
+11,2º E Grado en Ingeniería Informática,2º cuatrimestre,15:30-16:30,Lunes,FIS,E,E1,2.3
+11,2º E Grado en Ingeniería Informática,2º cuatrimestre,15:30-16:30,Lunes,FBD,E,E2,2.4
+11,2º E Grado en Ingeniería Informática,2º cuatrimestre,15:30-16:30,Martes,IA,E,E1,3.6
+11,2º E Grado en Ingeniería Informática,2º cuatrimestre,15:30-16:30,Martes,FBD,E,E2,3.7
+11,2º E Grado en Ingeniería Informática,2º cuatrimestre,15:30-16:30,Miércoles,AC,E,E1,3.9
+11,2º E Grado en Ingeniería Informática,2º cuatrimestre,15:30-16:30,Miércoles,IA,E,E2,3.1
+11,2º E Grado en Ingeniería Informática,2º cuatrimestre,15:30-16:30,Jueves,ALG,E,E1,3.7
+11,2º E Grado en Ingeniería Informática,2º cuatrimestre,15:30-16:30,Jueves,AC,E,E2,2.9
+11,2º E Grado en Ingeniería Informática,2º cuatrimestre,15:30-16:30,Viernes,FBD,E,E1,3.9
+11,2º E Grado en Ingeniería Informática,2º cuatrimestre,15:30-16:30,Viernes,FIS,E,E2,2.2
+11,2º E Grado en Ingeniería Informática,2º cuatrimestre,16:30-17:30,Lunes,FIS,E,E1,2.3
+11,2º E Grado en Ingeniería Informática,2º cuatrimestre,16:30-17:30,Lunes,FBD,E,E2,2.4
+11,2º E Grado en Ingeniería Informática,2º cuatrimestre,16:30-17:30,Martes,IA,E,E1,3.6
+11,2º E Grado en Ingeniería Informática,2º cuatrimestre,16:30-17:30,Martes,ALG,E,E2,3.7
+11,2º E Grado en Ingeniería Informática,2º cuatrimestre,16:30-17:30,Miércoles,AC,E,E1,3.9
+11,2º E Grado en Ingeniería Informática,2º cuatrimestre,16:30-17:30,Miércoles,IA,E,E2,3.1
+11,2º E Grado en Ingeniería Informática,2º cuatrimestre,16:30-17:30,Jueves,FBD,E,E1,3.7
+11,2º E Grado en Ingeniería Informática,2º cuatrimestre,16:30-17:30,Jueves,AC,E,E2,2.9
+11,2º E Grado en Ingeniería Informática,2º cuatrimestre,16:30-17:30,Viernes,FBD,E,E1,3.9
+11,2º E Grado en Ingeniería Informática,2º cuatrimestre,16:30-17:30,Viernes,FIS,E,E2,2.2
+11,2º E Grado en Ingeniería Informática,2º cuatrimestre,17:30-18:30,Lunes,FIS,E,,0.8
+11,2º E Grado en Ingeniería Informática,2º cuatrimestre,17:30-18:30,Martes,ALG,E,,0.8
+11,2º E Grado en Ingeniería Informática,2º cuatrimestre,17:30-18:30,Miércoles,IA,E,,0.8
+11,2º E Grado en Ingeniería Informática,2º cuatrimestre,17:30-18:30,Jueves,AC,E,,0.8
+11,2º E Grado en Ingeniería Informática,2º cuatrimestre,17:30-18:30,Viernes,FBD,E,,0.8
+11,2º E Grado en Ingeniería Informática,2º cuatrimestre,18:30-19:30,Lunes,FIS,E,,0.8
+11,2º E Grado en Ingeniería Informática,2º cuatrimestre,18:30-19:30,Martes,ALG,E,,0.8
+11,2º E Grado en Ingeniería Informática,2º cuatrimestre,18:30-19:30,Miércoles,IA,E,,0.8
+11,2º E Grado en Ingeniería Informática,2º cuatrimestre,18:30-19:30,Jueves,AC,E,,0.8
+11,2º E Grado en Ingeniería Informática,2º cuatrimestre,18:30-19:30,Viernes,ALG,E,,0.8
+12,3ºA Grado en Ingeniería Informática,1er. cuatrimestre,9:30-10:30,Lunes,MC,A,,0.5 (ed. auxiliar)
+12,3ºA Grado en Ingeniería Informática,1er. cuatrimestre,9:30-10:30,Martes,ISE,A,,0.5 (ed. auxiliar)
+12,3ºA Grado en Ingeniería Informática,1er. cuatrimestre,9:30-10:30,Miércoles,DDSI,A,A3,lab. 0.1
+12,3ºA Grado en Ingeniería Informática,1er. cuatrimestre,9:30-10:30,Jueves,FR,A,,0.5 (ed. auxiliar)
+12,3ºA Grado en Ingeniería Informática,1er. cuatrimestre,9:30-10:30,Viernes,IG,A,,0.5 (ed. auxiliar)
+12,3ºA Grado en Ingeniería Informática,1er. cuatrimestre,10:30-11:30,Lunes,MC,A,,0.5 (ed. auxiliar)
+12,3ºA Grado en Ingeniería Informática,1er. cuatrimestre,10:30-11:30,Martes,ISE,A,,0.5 (ed. auxiliar)
+12,3ºA Grado en Ingeniería Informática,1er. cuatrimestre,10:30-11:30,Miércoles,DDSI,A,,0.5 (ed. auxiliar)
+12,3ºA Grado en Ingeniería Informática,1er. cuatrimestre,10:30-11:30,Jueves,FR,A,,0.5 (ed. auxiliar)
+12,3ºA Grado en Ingeniería Informática,1er. cuatrimestre,10:30-11:30,Viernes,IG,A,,0.5 (ed. auxiliar)
+12,3ºA Grado en Ingeniería Informática,1er. cuatrimestre,11:30-12:30,Lunes,DDSI,A,A1,lab. 0.2
+12,3ºA Grado en Ingeniería Informática,1er. cuatrimestre,11:30-12:30,Lunes,FR,A,A2,3.7
+12,3ºA Grado en Ingeniería Informática,1er. cuatrimestre,11:30-12:30,Lunes,IG,A,A3,lab. 1.1
+12,3ºA Grado en Ingeniería Informática,1er. cuatrimestre,11:30-12:30,Martes,FR,A,A1,3.7
+12,3ºA Grado en Ingeniería Informática,1er. cuatrimestre,11:30-12:30,Martes,DDSI,A,A2,lab. 0.3
+12,3ºA Grado en Ingeniería Informática,1er. cuatrimestre,11:30-12:30,Martes,MC,A,A3,0.2
+12,3ºA Grado en Ingeniería Informática,1er. cuatrimestre,11:30-12:30,Miércoles,ISE,A,A1,lab. 0.2
+12,3ºA Grado en Ingeniería Informática,1er. cuatrimestre,11:30-12:30,Miércoles,MC,A,A2,0.3
+12,3ºA Grado en Ingeniería Informática,1er. cuatrimestre,11:30-12:30,Miércoles,FR,A,A3,3.7
+12,3ºA Grado en Ingeniería Informática,1er. cuatrimestre,11:30-12:30,Jueves,IG,A,A1,lab. 0.2
+12,3ºA Grado en Ingeniería Informática,1er. cuatrimestre,11:30-12:30,Jueves,ISE,A,A2,lab. 0.3
+12,3ºA Grado en Ingeniería Informática,1er. cuatrimestre,11:30-12:30,Jueves,DDSI,A,A3,lab. 1.1
+12,3ºA Grado en Ingeniería Informática,1er. cuatrimestre,11:30-12:30,Viernes,MC,A,A1,0.6 (aux)
+12,3ºA Grado en Ingeniería Informática,1er. cuatrimestre,11:30-12:30,Viernes,IG,A,A2,lab. 0.3
+12,3ºA Grado en Ingeniería Informática,1er. cuatrimestre,11:30-12:30,Viernes,ISE,A,A3,lab. 1.1
+12,3ºA Grado en Ingeniería Informática,1er. cuatrimestre,12:30-13:30,Lunes,DDSI,A,A1,lab. 0.2
+12,3ºA Grado en Ingeniería Informática,1er. cuatrimestre,12:30-13:30,Lunes,FR,A,A2,3.7
+12,3ºA Grado en Ingeniería Informática,1er. cuatrimestre,12:30-13:30,Lunes,IG,A,A3,lab. 1.1
+12,3ºA Grado en Ingeniería Informática,1er. cuatrimestre,12:30-13:30,Martes,FR,A,A1,3.7
+12,3ºA Grado en Ingeniería Informática,1er. cuatrimestre,12:30-13:30,Martes,DDSI,A,A2,lab. 0.3
+12,3ºA Grado en Ingeniería Informática,1er. cuatrimestre,12:30-13:30,Martes,MC,A,A3,0.2
+12,3ºA Grado en Ingeniería Informática,1er. cuatrimestre,12:30-13:30,Miércoles,ISE,A,A1,lab. 0.2
+12,3ºA Grado en Ingeniería Informática,1er. cuatrimestre,12:30-13:30,Miércoles,MC,A,A2,0.3
+12,3ºA Grado en Ingeniería Informática,1er. cuatrimestre,12:30-13:30,Miércoles,FR,A,A3,3.7
+12,3ºA Grado en Ingeniería Informática,1er. cuatrimestre,12:30-13:30,Jueves,IG,A,A1,lab. 0.2
+12,3ºA Grado en Ingeniería Informática,1er. cuatrimestre,12:30-13:30,Jueves,ISE,A,A2,lab. 0.3
+12,3ºA Grado en Ingeniería Informática,1er. cuatrimestre,12:30-13:30,Jueves,DDSI,A,A3,lab. 1.1
+12,3ºA Grado en Ingeniería Informática,1er. cuatrimestre,12:30-13:30,Viernes,MC,A,A1,0.6 (aux)
+12,3ºA Grado en Ingeniería Informática,1er. cuatrimestre,12:30-13:30,Viernes,IG,A,A2,lab. 0.3
+12,3ºA Grado en Ingeniería Informática,1er. cuatrimestre,12:30-13:30,Viernes,ISE,A,A3,lab. 1.1
+12,3ºA Grado en Ingeniería Informática,1er. cuatrimestre,13:30-14:30,Lunes,DDSI,A,A1,lab. 0.2
+12,3ºA Grado en Ingeniería Informática,1er. cuatrimestre,13:30-14:30,Martes,DDSI,A,A2,lab. 0.3
+13,3ºB Grado en Ingeniería Informática,1er. cuatrimestre,8:30-9:30,Miércoles,FR,B,B1,3.7
+13,3ºB Grado en Ingeniería Informática,1er. cuatrimestre,8:30-9:30,Viernes,DDSI,B,B3,lab. 1.1
+13,3ºB Grado en Ingeniería Informática,1er. cuatrimestre,9:30-10:30,Lunes,IG,B,B1,lab. 0.2
+13,3ºB Grado en Ingeniería Informática,1er. cuatrimestre,9:30-10:30,Lunes,DDSI,B,B2,lab. 0.3
+13,3ºB Grado en Ingeniería Informática,1er. cuatrimestre,9:30-10:30,Lunes,FR,B,B3,3.7
+13,3ºB Grado en Ingeniería Informática,1er. cuatrimestre,9:30-10:30,Martes,DDSI,B,B1,lab. 0.2
+13,3ºB Grado en Ingeniería Informática,1er. cuatrimestre,9:30-10:30,Martes,ISE,B,B2,lab. 0.3
+13,3ºB Grado en Ingeniería Informática,1er. cuatrimestre,9:30-10:30,Martes,MC,B,B3,1.2 (aux)
+13,3ºB Grado en Ingeniería Informática,1er. cuatrimestre,9:30-10:30,Miércoles,FR,B,B1,3.7
+13,3ºB Grado en Ingeniería Informática,1er. cuatrimestre,9:30-10:30,Miércoles,IG,B,B2,lab. 0.3
+13,3ºB Grado en Ingeniería Informática,1er. cuatrimestre,9:30-10:30,Miércoles,ISE,B,B3,lab. 1.1
+13,3ºB Grado en Ingeniería Informática,1er. cuatrimestre,9:30-10:30,Jueves,ISE,B,B1,lab. 0.2
+13,3ºB Grado en Ingeniería Informática,1er. cuatrimestre,9:30-10:30,Jueves,MC,B,B2,1.2 (aux)
+13,3ºB Grado en Ingeniería Informática,1er. cuatrimestre,9:30-10:30,Jueves,IG,B,B3,lab. 1.1
+13,3ºB Grado en Ingeniería Informática,1er. cuatrimestre,9:30-10:30,Viernes,MC,B,B1,0.6 (aux)
+13,3ºB Grado en Ingeniería Informática,1er. cuatrimestre,9:30-10:30,Viernes,FR,B,B2,3.7
+13,3ºB Grado en Ingeniería Informática,1er. cuatrimestre,9:30-10:30,Viernes,DDSI,B,B3,lab. 1.1
+13,3ºB Grado en Ingeniería Informática,1er. cuatrimestre,10:30-11:30,Lunes,IG,B,B1,lab. 0.2
+13,3ºB Grado en Ingeniería Informática,1er. cuatrimestre,10:30-11:30,Lunes,DDSI,B,B2,lab. 0.3
+13,3ºB Grado en Ingeniería Informática,1er. cuatrimestre,10:30-11:30,Lunes,FR,B,B3,3.7
+13,3ºB Grado en Ingeniería Informática,1er. cuatrimestre,10:30-11:30,Martes,DDSI,B,B1,lab. 0.2
+13,3ºB Grado en Ingeniería Informática,1er. cuatrimestre,10:30-11:30,Martes,ISE,B,B2,lab. 0.3
+13,3ºB Grado en Ingeniería Informática,1er. cuatrimestre,10:30-11:30,Martes,MC,B,B3,1.2 (aux)
+13,3ºB Grado en Ingeniería Informática,1er. cuatrimestre,10:30-11:30,Miércoles,DDSI,B,B1,lab. 0.2
+13,3ºB Grado en Ingeniería Informática,1er. cuatrimestre,10:30-11:30,Miércoles,IG,B,B2,lab. 0.3
+13,3ºB Grado en Ingeniería Informática,1er. cuatrimestre,10:30-11:30,Miércoles,ISE,B,B3,lab. 1.1
+13,3ºB Grado en Ingeniería Informática,1er. cuatrimestre,10:30-11:30,Jueves,ISE,B,B1,lab. 0.2
+13,3ºB Grado en Ingeniería Informática,1er. cuatrimestre,10:30-11:30,Jueves,MC,B,B2,1.2 (aux)
+13,3ºB Grado en Ingeniería Informática,1er. cuatrimestre,10:30-11:30,Jueves,IG,B,B3,lab. 1.1
+13,3ºB Grado en Ingeniería Informática,1er. cuatrimestre,10:30-11:30,Viernes,MC,B,B1,0.6 (aux)
+13,3ºB Grado en Ingeniería Informática,1er. cuatrimestre,10:30-11:30,Viernes,FR,B,B2,3.7
+13,3ºB Grado en Ingeniería Informática,1er. cuatrimestre,10:30-11:30,Viernes,DDSI,B,B3,lab. 1.1
+13,3ºB Grado en Ingeniería Informática,1er. cuatrimestre,11:30-12:30,Lunes,ISE,B,,0.5 (ed. auxiliar)
+13,3ºB Grado en Ingeniería Informática,1er. cuatrimestre,11:30-12:30,Martes,IG,B,,0.5 (ed. auxiliar)
+13,3ºB Grado en Ingeniería Informática,1er. cuatrimestre,11:30-12:30,Miércoles,DDSI,B,,0.5 (ed. auxiliar)
+13,3ºB Grado en Ingeniería Informática,1er. cuatrimestre,11:30-12:30,Jueves,MC,B,,0.5 (ed. auxiliar)
+13,3ºB Grado en Ingeniería Informática,1er. cuatrimestre,11:30-12:30,Viernes,FR,B,,0.5 (ed. auxiliar)
+13,3ºB Grado en Ingeniería Informática,1er. cuatrimestre,12:30-13:30,Lunes,ISE,B,,0.5 (ed. auxiliar)
+13,3ºB Grado en Ingeniería Informática,1er. cuatrimestre,12:30-13:30,Martes,IG,B,,0.5 (ed. auxiliar)
+13,3ºB Grado en Ingeniería Informática,1er. cuatrimestre,12:30-13:30,Miércoles,DDSI,B,B2,lab. 1.1
+13,3ºB Grado en Ingeniería Informática,1er. cuatrimestre,12:30-13:30,Jueves,MC,B,,0.5 (ed. auxiliar)
+13,3ºB Grado en Ingeniería Informática,1er. cuatrimestre,12:30-13:30,Viernes,FR,B,,0.5 (ed. auxiliar)
+14,3ºC Grado en Ingeniería Informática,1er. cuatrimestre,15:30-16:30,Lunes,DDSI,C,C1,2.7
+14,3ºC Grado en Ingeniería Informática,1er. cuatrimestre,15:30-16:30,Lunes,FR,C,C2,3.7
+14,3ºC Grado en Ingeniería Informática,1er. cuatrimestre,15:30-16:30,Martes,FR,C,C1,3.7
+14,3ºC Grado en Ingeniería Informática,1er. cuatrimestre,15:30-16:30,Martes,IG,C,C2,2.7
+14,3ºC Grado en Ingeniería Informática,1er. cuatrimestre,15:30-16:30,Miércoles,IG,C,C1,3.1
+14,3ºC Grado en Ingeniería Informática,1er. cuatrimestre,15:30-16:30,Miércoles,DDSI,C,C2,2.1
+14,3ºC Grado en Ingeniería Informática,1er. cuatrimestre,15:30-16:30,Jueves,ISE,C,C1,2.3
+14,3ºC Grado en Ingeniería Informática,1er. cuatrimestre,15:30-16:30,Jueves,MC,C,C2,0.3
+14,3ºC Grado en Ingeniería Informática,1er. cuatrimestre,15:30-16:30,Viernes,DDSI,C,C1,2.2
+14,3ºC Grado en Ingeniería Informática,1er. cuatrimestre,15:30-16:30,Viernes,ISE,C,C2,2.3
+14,3ºC Grado en Ingeniería Informática,1er. cuatrimestre,16:30-17:30,Lunes,MC,C,C1,1.2
+14,3ºC Grado en Ingeniería Informática,1er. cuatrimestre,16:30-17:30,Lunes,FR,C,C2,3.7
+14,3ºC Grado en Ingeniería Informática,1er. cuatrimestre,16:30-17:30,Martes,FR,C,C1,3.7
+14,3ºC Grado en Ingeniería Informática,1er. cuatrimestre,16:30-17:30,Martes,IG,C,C2,2.7
+14,3ºC Grado en Ingeniería Informática,1er. cuatrimestre,16:30-17:30,Miércoles,IG,C,C1,3.1
+14,3ºC Grado en Ingeniería Informática,1er. cuatrimestre,16:30-17:30,Miércoles,DDSI,C,C2,2.1
+14,3ºC Grado en Ingeniería Informática,1er. cuatrimestre,16:30-17:30,Jueves,ISE,C,C1,2.3
+14,3ºC Grado en Ingeniería Informática,1er. cuatrimestre,16:30-17:30,Jueves,MC,C,C2,0.3
+14,3ºC Grado en Ingeniería Informática,1er. cuatrimestre,16:30-17:30,Viernes,DDSI,C,C1,2.2
+14,3ºC Grado en Ingeniería Informática,1er. cuatrimestre,16:30-17:30,Viernes,ISE,C,C2,2.3
+14,3ºC Grado en Ingeniería Informática,1er. cuatrimestre,17:30-18:30,Lunes,MC,C,C1,1.2
+14,3ºC Grado en Ingeniería Informática,1er. cuatrimestre,17:30-18:30,Lunes,DDSI,C,C2,2.1
+14,3ºC Grado en Ingeniería Informática,1er. cuatrimestre,17:30-18:30,Martes,MC,C,,1.2
+14,3ºC Grado en Ingeniería Informática,1er. cuatrimestre,17:30-18:30,Miércoles,IG,C,,1.2
+14,3ºC Grado en Ingeniería Informática,1er. cuatrimestre,17:30-18:30,Jueves,FR,C,,1.2
+14,3ºC Grado en Ingeniería Informática,1er. cuatrimestre,17:30-18:30,Viernes,ISE,C,,1.2
+14,3ºC Grado en Ingeniería Informática,1er. cuatrimestre,18:30-19:30,Lunes,DDSI,C,,1.2
+14,3ºC Grado en Ingeniería Informática,1er. cuatrimestre,18:30-19:30,Martes,MC,C,,1.2
+14,3ºC Grado en Ingeniería Informática,1er. cuatrimestre,18:30-19:30,Miércoles,IG,C,,1.2
+14,3ºC Grado en Ingeniería Informática,1er. cuatrimestre,18:30-19:30,Jueves,FR,C,,1.2
+14,3ºC Grado en Ingeniería Informática,1er. cuatrimestre,18:30-19:30,Viernes,ISE,C,,1.2
+15,3ºD Grado en Ingeniería Informática,1er. cuatrimestre,15:30-16:30,Lunes,DDSI,D,D1,2.1
+15,3ºD Grado en Ingeniería Informática,1er. cuatrimestre,15:30-16:30,Lunes,IG,D,D2,3.1
+15,3ºD Grado en Ingeniería Informática,1er. cuatrimestre,15:30-16:30,Martes,ISE,D,D1,3.1
+15,3ºD Grado en Ingeniería Informática,1er. cuatrimestre,15:30-16:30,Martes,DDSI,D,D2,2.6
+15,3ºD Grado en Ingeniería Informática,1er. cuatrimestre,15:30-16:30,Miércoles,FR,D,D1,3.7
+15,3ºD Grado en Ingeniería Informática,1er. cuatrimestre,15:30-16:30,Miércoles,ISE,D,D2,2.8
+15,3ºD Grado en Ingeniería Informática,1er. cuatrimestre,15:30-16:30,Miércoles,MC,D,D3,1.3
+15,3ºD Grado en Ingeniería Informática,1er. cuatrimestre,15:30-16:30,Jueves,MC,D,D1,1.7
+15,3ºD Grado en Ingeniería Informática,1er. cuatrimestre,15:30-16:30,Jueves,FR,D,D2,3.7
+15,3ºD Grado en Ingeniería Informática,1er. cuatrimestre,15:30-16:30,Viernes,DDSI,D,D1,2.4
+15,3ºD Grado en Ingeniería Informática,1er. cuatrimestre,15:30-16:30,Viernes,MC,D,D2,1.7
+15,3ºD Grado en Ingeniería Informática,1er. cuatrimestre,16:30-17:30,Lunes,DDSI,D,D1,2.1
+15,3ºD Grado en Ingeniería Informática,1er. cuatrimestre,16:30-17:30,Lunes,IG,D,D2,3.1
+15,3ºD Grado en Ingeniería Informática,1er. cuatrimestre,16:30-17:30,Martes,ISE,D,D1,3.1
+15,3ºD Grado en Ingeniería Informática,1er. cuatrimestre,16:30-17:30,Martes,DDSI,D,D2,2.6
+15,3ºD Grado en Ingeniería Informática,1er. cuatrimestre,16:30-17:30,Miércoles,FR,D,D1,3.7
+15,3ºD Grado en Ingeniería Informática,1er. cuatrimestre,16:30-17:30,Miércoles,ISE,D,D2,2.8
+15,3ºD Grado en Ingeniería Informática,1er. cuatrimestre,16:30-17:30,Miércoles,MC,D,D3,1.3
+15,3ºD Grado en Ingeniería Informática,1er. cuatrimestre,16:30-17:30,Jueves,MC,D,D1,1.7
+15,3ºD Grado en Ingeniería Informática,1er. cuatrimestre,16:30-17:30,Jueves,FR,D,D2,3.7
+15,3ºD Grado en Ingeniería Informática,1er. cuatrimestre,16:30-17:30,Viernes,IG,D,D1,3.7
+15,3ºD Grado en Ingeniería Informática,1er. cuatrimestre,16:30-17:30,Viernes,MC,D,D2,1.7
+15,3ºD Grado en Ingeniería Informática,1er. cuatrimestre,17:30-18:30,Lunes,IG,D,,1.7
+15,3ºD Grado en Ingeniería Informática,1er. cuatrimestre,17:30-18:30,Martes,FR,D,,1.7
+15,3ºD Grado en Ingeniería Informática,1er. cuatrimestre,17:30-18:30,Miércoles,MC,D,,0.6
+15,3ºD Grado en Ingeniería Informática,1er. cuatrimestre,17:30-18:30,Jueves,ISE,D,,1.7
+15,3ºD Grado en Ingeniería Informática,1er. cuatrimestre,17:30-18:30,Viernes,IG,D,D1,3.7
+15,3ºD Grado en Ingeniería Informática,1er. cuatrimestre,17:30-18:30,Viernes,DDSI,D,D2,2.2
+15,3ºD Grado en Ingeniería Informática,1er. cuatrimestre,18:30-19:30,Lunes,IG,D,,1.7
+15,3ºD Grado en Ingeniería Informática,1er. cuatrimestre,18:30-19:30,Martes,FR,D,,1.7
+15,3ºD Grado en Ingeniería Informática,1er. cuatrimestre,18:30-19:30,Miércoles,MC,D,,0.6
+15,3ºD Grado en Ingeniería Informática,1er. cuatrimestre,18:30-19:30,Jueves,ISE,D,,1.7
+15,3ºD Grado en Ingeniería Informática,1er. cuatrimestre,18:30-19:30,Viernes,DDSI,D,,1.7
+16,3ºE Grado en Ingeniería Informática,1er. cuatrimestre,15:30-16:30,Lunes,FR,E,,1.7
+16,3ºE Grado en Ingeniería Informática,1er. cuatrimestre,15:30-16:30,Martes,IG,E,,1.7
+16,3ºE Grado en Ingeniería Informática,1er. cuatrimestre,15:30-16:30,Miércoles,ISE,E,,1.7
+16,3ºE Grado en Ingeniería Informática,1er. cuatrimestre,16:30-17:30,Lunes,FR,E,,1.7
+16,3ºE Grado en Ingeniería Informática,1er. cuatrimestre,16:30-17:30,Martes,IG,E,,1.7
+16,3ºE Grado en Ingeniería Informática,1er. cuatrimestre,16:30-17:30,Miércoles,ISE,E,,1.7
+16,3ºE Grado en Ingeniería Informática,1er. cuatrimestre,17:30-18:30,Lunes,ISE,E,E1,3.5
+16,3ºE Grado en Ingeniería Informática,1er. cuatrimestre,17:30-18:30,Lunes,FR,E,E2,3.7
+16,3ºE Grado en Ingeniería Informática,1er. cuatrimestre,17:30-18:30,Martes,FR,E,E1,3.7
+16,3ºE Grado en Ingeniería Informática,1er. cuatrimestre,17:30-18:30,Martes,IG,E,E2,2.7
+16,3ºE Grado en Ingeniería Informática,1er. cuatrimestre,17:30-18:30,Martes,ISE,E,E3,2.6
+16,3ºE Grado en Ingeniería Informática,1er. cuatrimestre,17:30-18:30,Miércoles,IG,E,E1,2.3
+16,3ºE Grado en Ingeniería Informática,1er. cuatrimestre,17:30-18:30,Miércoles,ISE,E,E2,3.8
+16,3ºE Grado en Ingeniería Informática,1er. cuatrimestre,18:30-19:30,Lunes,ISE,E,E1,3.5
+16,3ºE Grado en Ingeniería Informática,1er. cuatrimestre,18:30-19:30,Lunes,FR,E,E2,3.7
+16,3ºE Grado en Ingeniería Informática,1er. cuatrimestre,18:30-19:30,Martes,FR,E,E1,3.7
+16,3ºE Grado en Ingeniería Informática,1er. cuatrimestre,18:30-19:30,Martes,IG,E,E2,2.7
+16,3ºE Grado en Ingeniería Informática,1er. cuatrimestre,18:30-19:30,Martes,ISE,E,E3,2.6
+16,3ºE Grado en Ingeniería Informática,1er. cuatrimestre,18:30-19:30,Miércoles,IG,E,E1,2.3
+16,3ºE Grado en Ingeniería Informática,1er. cuatrimestre,18:30-19:30,Miércoles,ISE,E,E2,3.8
+17,3º Grado en Ingeniería Informática (Ingeniería de computadores),2º cuatrimestre,15:30-16:30,Lunes,DSE,,A1,3.10
+17,3º Grado en Ingeniería Informática (Ingeniería de computadores),2º cuatrimestre,15:30-16:30,Lunes,ACAP,,A2,3.9
+17,3º Grado en Ingeniería Informática (Ingeniería de computadores),2º cuatrimestre,15:30-16:30,Martes,ACAP,,A1,3.9
+17,3º Grado en Ingeniería Informática (Ingeniería de computadores),2º cuatrimestre,15:30-16:30,Martes,SMP,,A2,3.3
+17,3º Grado en Ingeniería Informática (Ingeniería de computadores),2º cuatrimestre,15:30-16:30,Miércoles,DHD,,A1,2.2
+17,3º Grado en Ingeniería Informática (Ingeniería de computadores),2º cuatrimestre,15:30-16:30,Miércoles,AS,,A2,1.7
+17,3º Grado en Ingeniería Informática (Ingeniería de computadores),2º cuatrimestre,15:30-16:30,Jueves,SMP,,A1,3.3
+17,3º Grado en Ingeniería Informática (Ingeniería de computadores),2º cuatrimestre,15:30-16:30,Jueves,DHD,,A2,2.2
+17,3º Grado en Ingeniería Informática (Ingeniería de computadores),2º cuatrimestre,15:30-16:30,Viernes,AS,,A1,1.7
+17,3º Grado en Ingeniería Informática (Ingeniería de computadores),2º cuatrimestre,15:30-16:30,Viernes,DSE,,A2,3.10
+17,3º Grado en Ingeniería Informática (Ingeniería de computadores),2º cuatrimestre,16:30-17:30,Lunes,DSE,,A1,3.10
+17,3º Grado en Ingeniería Informática (Ingeniería de computadores),2º cuatrimestre,16:30-17:30,Lunes,ACAP,,A2,3.9
+17,3º Grado en Ingeniería Informática (Ingeniería de computadores),2º cuatrimestre,16:30-17:30,Martes,ACAP,,A1,3.9
+17,3º Grado en Ingeniería Informática (Ingeniería de computadores),2º cuatrimestre,16:30-17:30,Martes,SMP,,A2,3.3
+17,3º Grado en Ingeniería Informática (Ingeniería de computadores),2º cuatrimestre,16:30-17:30,Miércoles,DHD,,A1,2.2
+17,3º Grado en Ingeniería Informática (Ingeniería de computadores),2º cuatrimestre,16:30-17:30,Miércoles,AS,,A2,1.7
+17,3º Grado en Ingeniería Informática (Ingeniería de computadores),2º cuatrimestre,16:30-17:30,Jueves,SMP,,A1,3.3
+17,3º Grado en Ingeniería Informática (Ingeniería de computadores),2º cuatrimestre,16:30-17:30,Jueves,DHD,,A2,2.2
+17,3º Grado en Ingeniería Informática (Ingeniería de computadores),2º cuatrimestre,16:30-17:30,Viernes,AS,,A1,1.7
+17,3º Grado en Ingeniería Informática (Ingeniería de computadores),2º cuatrimestre,16:30-17:30,Viernes,DSE,,A2,3.10
+17,3º Grado en Ingeniería Informática (Ingeniería de computadores),2º cuatrimestre,17:30-18:30,Lunes,ACAP,,,1.7
+17,3º Grado en Ingeniería Informática (Ingeniería de computadores),2º cuatrimestre,17:30-18:30,Martes,AS,,,1.7
+17,3º Grado en Ingeniería Informática (Ingeniería de computadores),2º cuatrimestre,17:30-18:30,Miércoles,DHD,,,1.7
+17,3º Grado en Ingeniería Informática (Ingeniería de computadores),2º cuatrimestre,17:30-18:30,Jueves,SMP,,,1.7
+17,3º Grado en Ingeniería Informática (Ingeniería de computadores),2º cuatrimestre,17:30-18:30,Viernes,DSE,,,1.7
+17,3º Grado en Ingeniería Informática (Ingeniería de computadores),2º cuatrimestre,18:30-19:30,Lunes,ACAP,,,1.7
+17,3º Grado en Ingeniería Informática (Ingeniería de computadores),2º cuatrimestre,18:30-19:30,Martes,AS,,,1.7
+17,3º Grado en Ingeniería Informática (Ingeniería de computadores),2º cuatrimestre,18:30-19:30,Miércoles,DHD,,,1.7
+17,3º Grado en Ingeniería Informática (Ingeniería de computadores),2º cuatrimestre,18:30-19:30,Jueves,SMP,,,1.7
+17,3º Grado en Ingeniería Informática (Ingeniería de computadores),2º cuatrimestre,18:30-19:30,Viernes,DSE,,,1.7
+18,3º Grado en Ingeniería Informática (Ingeniería delab. Software – A),2º cuatrimestre,9:30-10:30,Lunes,DS,,,0.6 (ed. aux)
+18,3º Grado en Ingeniería Informática (Ingeniería delab. Software – A),2º cuatrimestre,9:30-10:30,Martes,SIBW,,,0.6 (ed. aux)
+18,3º Grado en Ingeniería Informática (Ingeniería delab. Software – A),2º cuatrimestre,9:30-10:30,Miércoles,SG,,,0.6 (ed. aux)
+18,3º Grado en Ingeniería Informática (Ingeniería delab. Software – A),2º cuatrimestre,9:30-10:30,Jueves,DIU,,,0.6 (ed. aux)
+18,3º Grado en Ingeniería Informática (Ingeniería delab. Software – A),2º cuatrimestre,9:30-10:30,Viernes,DSD,,,0.6 (ed. aux)
+18,3º Grado en Ingeniería Informática (Ingeniería delab. Software – A),2º cuatrimestre,10:30-11:30,Lunes,DS,,,0.6 (ed. aux)
+18,3º Grado en Ingeniería Informática (Ingeniería delab. Software – A),2º cuatrimestre,10:30-11:30,Martes,SIBW,,,0.6 (ed. aux)
+18,3º Grado en Ingeniería Informática (Ingeniería delab. Software – A),2º cuatrimestre,10:30-11:30,Miércoles,SG,,,0.6 (ed. aux)
+18,3º Grado en Ingeniería Informática (Ingeniería delab. Software – A),2º cuatrimestre,10:30-11:30,Jueves,DIU,,,0.6 (ed. aux)
+18,3º Grado en Ingeniería Informática (Ingeniería delab. Software – A),2º cuatrimestre,10:30-11:30,Viernes,DSD,,,0.6 (ed. aux)
+18,3º Grado en Ingeniería Informática (Ingeniería delab. Software – A),2º cuatrimestre,11:30-12:30,Lunes,SG,,A1,lab. 0.2
+18,3º Grado en Ingeniería Informática (Ingeniería delab. Software – A),2º cuatrimestre,11:30-12:30,Lunes,DSD,,A2,lab. 0.3
+18,3º Grado en Ingeniería Informática (Ingeniería delab. Software – A),2º cuatrimestre,11:30-12:30,Martes,DSD,,A1,lab. 0.2
+18,3º Grado en Ingeniería Informática (Ingeniería delab. Software – A),2º cuatrimestre,11:30-12:30,Martes,DIU,,A2,lab. 0.3
+18,3º Grado en Ingeniería Informática (Ingeniería delab. Software – A),2º cuatrimestre,11:30-12:30,Miércoles,DIU,,A1,lab. 0.2
+18,3º Grado en Ingeniería Informática (Ingeniería delab. Software – A),2º cuatrimestre,11:30-12:30,Miércoles,DS,,A2,lab. 0.3
+18,3º Grado en Ingeniería Informática (Ingeniería delab. Software – A),2º cuatrimestre,11:30-12:30,Jueves,DS,,A1,lab. 0.2
+18,3º Grado en Ingeniería Informática (Ingeniería delab. Software – A),2º cuatrimestre,11:30-12:30,Jueves,SIBW,,A2,lab. 0.3
+18,3º Grado en Ingeniería Informática (Ingeniería delab. Software – A),2º cuatrimestre,11:30-12:30,Viernes,SIBW,,A1,lab. 0.2
+18,3º Grado en Ingeniería Informática (Ingeniería delab. Software – A),2º cuatrimestre,11:30-12:30,Viernes,SG,,A2,lab. 0.3
+18,3º Grado en Ingeniería Informática (Ingeniería delab. Software – A),2º cuatrimestre,12:30-13:30,Lunes,SG,,A1,lab. 0.2
+18,3º Grado en Ingeniería Informática (Ingeniería delab. Software – A),2º cuatrimestre,12:30-13:30,Lunes,DSD,,A2,lab. 0.3
+18,3º Grado en Ingeniería Informática (Ingeniería delab. Software – A),2º cuatrimestre,12:30-13:30,Martes,DSD,,A1,lab. 0.2
+18,3º Grado en Ingeniería Informática (Ingeniería delab. Software – A),2º cuatrimestre,12:30-13:30,Martes,DIU,,A2,lab. 0.3
+18,3º Grado en Ingeniería Informática (Ingeniería delab. Software – A),2º cuatrimestre,12:30-13:30,Miércoles,DIU,,A1,lab. 0.2
+18,3º Grado en Ingeniería Informática (Ingeniería delab. Software – A),2º cuatrimestre,12:30-13:30,Miércoles,DS,,A2,lab. 0.3
+18,3º Grado en Ingeniería Informática (Ingeniería delab. Software – A),2º cuatrimestre,12:30-13:30,Jueves,DS,,A1,lab. 0.2
+18,3º Grado en Ingeniería Informática (Ingeniería delab. Software – A),2º cuatrimestre,12:30-13:30,Jueves,SIBW,,A2,lab. 0.3
+18,3º Grado en Ingeniería Informática (Ingeniería delab. Software – A),2º cuatrimestre,12:30-13:30,Viernes,SIBW,,A1,lab. 0.2
+18,3º Grado en Ingeniería Informática (Ingeniería delab. Software – A),2º cuatrimestre,12:30-13:30,Viernes,SG,,A2,lab. 0.3
+19,3º Grado en Ingeniería Informática (Ingeniería del Software – B),2º cuatrimestre,15:30-16:30,Lunes,DS,,,0.6
+19,3º Grado en Ingeniería Informática (Ingeniería del Software – B),2º cuatrimestre,15:30-16:30,Martes,SIBW,,,0.6
+19,3º Grado en Ingeniería Informática (Ingeniería del Software – B),2º cuatrimestre,15:30-16:30,Miércoles,SG,,,0.6
+19,3º Grado en Ingeniería Informática (Ingeniería del Software – B),2º cuatrimestre,15:30-16:30,Jueves,DIU,,,0.6
+19,3º Grado en Ingeniería Informática (Ingeniería del Software – B),2º cuatrimestre,15:30-16:30,Viernes,DSD,,,0.6
+19,3º Grado en Ingeniería Informática (Ingeniería del Software – B),2º cuatrimestre,16:30-17:30,Lunes,DS,,,0.6
+19,3º Grado en Ingeniería Informática (Ingeniería del Software – B),2º cuatrimestre,16:30-17:30,Martes,SIBW,,,0.6
+19,3º Grado en Ingeniería Informática (Ingeniería del Software – B),2º cuatrimestre,16:30-17:30,Miércoles,SG,,,0.6
+19,3º Grado en Ingeniería Informática (Ingeniería del Software – B),2º cuatrimestre,16:30-17:30,Jueves,DIU,,,0.6
+19,3º Grado en Ingeniería Informática (Ingeniería del Software – B),2º cuatrimestre,16:30-17:30,Viernes,DSD,,,0.6
+19,3º Grado en Ingeniería Informática (Ingeniería del Software – B),2º cuatrimestre,17:30-18:30,Lunes,DIU,,B1,2.2
+19,3º Grado en Ingeniería Informática (Ingeniería del Software – B),2º cuatrimestre,17:30-18:30,Lunes,DS,,B2,-1.1
+19,3º Grado en Ingeniería Informática (Ingeniería del Software – B),2º cuatrimestre,17:30-18:30,Martes,DSD,,B1,2.4
+19,3º Grado en Ingeniería Informática (Ingeniería del Software – B),2º cuatrimestre,17:30-18:30,Martes,SIBW,,B2,2.2
+19,3º Grado en Ingeniería Informática (Ingeniería del Software – B),2º cuatrimestre,17:30-18:30,Miércoles,SG,,B1,3.3
+19,3º Grado en Ingeniería Informática (Ingeniería del Software – B),2º cuatrimestre,17:30-18:30,Miércoles,DSD,,B2,-1.1
+19,3º Grado en Ingeniería Informática (Ingeniería del Software – B),2º cuatrimestre,17:30-18:30,Jueves,DS,,B1,3.2
+19,3º Grado en Ingeniería Informática (Ingeniería del Software – B),2º cuatrimestre,17:30-18:30,Jueves,SG,,B2,2.8
+19,3º Grado en Ingeniería Informática (Ingeniería del Software – B),2º cuatrimestre,17:30-18:30,Viernes,SIBW,,B1,3.5
+19,3º Grado en Ingeniería Informática (Ingeniería del Software – B),2º cuatrimestre,17:30-18:30,Viernes,DIU,,B2,3.2
+19,3º Grado en Ingeniería Informática (Ingeniería del Software – B),2º cuatrimestre,18:30-19:30,Lunes,DIU,,B1,2.2
+19,3º Grado en Ingeniería Informática (Ingeniería del Software – B),2º cuatrimestre,18:30-19:30,Lunes,DS,,B2,-1.1
+19,3º Grado en Ingeniería Informática (Ingeniería del Software – B),2º cuatrimestre,18:30-19:30,Martes,DSD,,B1,2.4
+19,3º Grado en Ingeniería Informática (Ingeniería del Software – B),2º cuatrimestre,18:30-19:30,Martes,SIBW,,B2,2.2
+19,3º Grado en Ingeniería Informática (Ingeniería del Software – B),2º cuatrimestre,18:30-19:30,Miércoles,SG,,B1,3.3
+19,3º Grado en Ingeniería Informática (Ingeniería del Software – B),2º cuatrimestre,18:30-19:30,Miércoles,DSD,,B2,-1.1
+19,3º Grado en Ingeniería Informática (Ingeniería del Software – B),2º cuatrimestre,18:30-19:30,Jueves,DS,,B1,3.2
+19,3º Grado en Ingeniería Informática (Ingeniería del Software – B),2º cuatrimestre,18:30-19:30,Jueves,SG,,B2,2.8
+19,3º Grado en Ingeniería Informática (Ingeniería del Software – B),2º cuatrimestre,18:30-19:30,Viernes,SIBW,,B1,3.5
+19,3º Grado en Ingeniería Informática (Ingeniería del Software – B),2º cuatrimestre,18:30-19:30,Viernes,DIU,,B2,3.2
+20,3º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes – A),2º cuatrimestre,9:30-10:30,Lunes,AA,,A1,lab. 0.2
+20,3º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes – A),2º cuatrimestre,9:30-10:30,Lunes,MH,,A2,0.12
+20,3º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes – A),2º cuatrimestre,9:30-10:30,Lunes,MAC,,A3,lab. 1.1
+20,3º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes – A),2º cuatrimestre,9:30-10:30,Martes,IC,,A1,lab. 0.2
+20,3º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes – A),2º cuatrimestre,9:30-10:30,Martes,TSI,,A2,lab. 0.3
+20,3º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes – A),2º cuatrimestre,9:30-10:30,Martes,AA,,A3,lab. 1.1
+20,3º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes – A),2º cuatrimestre,9:30-10:30,Miércoles,TSI,,A1,lab. 0.2
+20,3º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes – A),2º cuatrimestre,9:30-10:30,Miércoles,IC,,A2,lab. 0.3
+20,3º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes – A),2º cuatrimestre,9:30-10:30,Miércoles,MH,,A3,0.12
+20,3º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes – A),2º cuatrimestre,9:30-10:30,Jueves,MAC,,A1,0.12
+20,3º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes – A),2º cuatrimestre,9:30-10:30,Jueves,AA,,A2,lab. 0.3
+20,3º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes – A),2º cuatrimestre,9:30-10:30,Jueves,TSI,,A3,lab. 1.1
+20,3º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes – A),2º cuatrimestre,9:30-10:30,Viernes,MH,,A1,0.12
+20,3º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes – A),2º cuatrimestre,9:30-10:30,Viernes,MAC,,A2,lab. 0.3
+20,3º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes – A),2º cuatrimestre,9:30-10:30,Viernes,IC,,A3,lab. 1.1
+20,3º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes – A),2º cuatrimestre,10:30-11:30,Lunes,AA,,A1,lab. 0.2
+20,3º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes – A),2º cuatrimestre,10:30-11:30,Lunes,MH,,A2,0.12
+20,3º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes – A),2º cuatrimestre,10:30-11:30,Lunes,MAC,,A3,lab. 1.1
+20,3º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes – A),2º cuatrimestre,10:30-11:30,Martes,IC,,A1,lab. 0.2
+20,3º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes – A),2º cuatrimestre,10:30-11:30,Martes,TSI,,A2,lab. 0.3
+20,3º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes – A),2º cuatrimestre,10:30-11:30,Martes,AA,,A3,lab. 1.1
+20,3º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes – A),2º cuatrimestre,10:30-11:30,Miércoles,TSI,,A1,lab. 0.2
+20,3º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes – A),2º cuatrimestre,10:30-11:30,Miércoles,IC,,A2,lab. 0.3
+20,3º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes – A),2º cuatrimestre,10:30-11:30,Miércoles,MH,,A3,0.12
+20,3º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes – A),2º cuatrimestre,10:30-11:30,Jueves,MAC,,A1,0.12
+20,3º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes – A),2º cuatrimestre,10:30-11:30,Jueves,AA,,A2,lab. 0.3
+20,3º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes – A),2º cuatrimestre,10:30-11:30,Jueves,TSI,,A3,lab. 1.1
+20,3º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes – A),2º cuatrimestre,10:30-11:30,Viernes,MH,,A1,0.12
+20,3º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes – A),2º cuatrimestre,10:30-11:30,Viernes,MAC,,A2,lab. 0.3
+20,3º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes – A),2º cuatrimestre,10:30-11:30,Viernes,IC,,A3,lab. 1.1
+20,3º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes – A),2º cuatrimestre,11:30-12:30,Lunes,IC,,,0.6 (ed. auxiliar)
+20,3º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes – A),2º cuatrimestre,11:30-12:30,Martes,MAC,,,0.6 (ed. auxiliar)
+20,3º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes – A),2º cuatrimestre,11:30-12:30,Miércoles,AA,,,0.6 (ed. auxiliar)
+20,3º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes – A),2º cuatrimestre,11:30-12:30,Jueves,MH,,,0.6 (ed. auxiliar)
+20,3º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes – A),2º cuatrimestre,11:30-12:30,Viernes,TSI,,,0.6 (ed. auxiliar)
+20,3º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes – A),2º cuatrimestre,12:30-13:30,Lunes,IC,,,0.6 (ed. auxiliar)
+20,3º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes – A),2º cuatrimestre,12:30-13:30,Martes,MAC,,,0.6 (ed. auxiliar)
+20,3º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes – A),2º cuatrimestre,12:30-13:30,Miércoles,AA,,,0.6 (ed. auxiliar)
+20,3º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes – A),2º cuatrimestre,12:30-13:30,Jueves,MH,,,0.6 (ed. auxiliar)
+20,3º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes – A),2º cuatrimestre,12:30-13:30,Viernes,TSI,,,0.6 (ed. auxiliar)
+21,3º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes – B),2º cuatrimestre,15:30-16:30,Lunes,AA,,B1,2.1
+21,3º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes – B),2º cuatrimestre,15:30-16:30,Lunes,MH,,B2,1.1
+21,3º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes – B),2º cuatrimestre,15:30-16:30,Martes,IC,,B1,2.2
+21,3º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes – B),2º cuatrimestre,15:30-16:30,Martes,TSI,,B2,3.5
+21,3º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes – B),2º cuatrimestre,15:30-16:30,Miércoles,TSI,,B1,3.3
+21,3º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes – B),2º cuatrimestre,15:30-16:30,Miércoles,IC,,B2,3.2
+21,3º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes – B),2º cuatrimestre,15:30-16:30,Jueves,MAC,,B1,1.4
+21,3º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes – B),2º cuatrimestre,15:30-16:30,Jueves,AA,,B2,2.7
+21,3º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes – B),2º cuatrimestre,15:30-16:30,Viernes,MH,,B1,1.1
+21,3º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes – B),2º cuatrimestre,15:30-16:30,Viernes,MAC,,B2,1.4
+21,3º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes – B),2º cuatrimestre,16:30-17:30,Lunes,AA,,B1,2.1
+21,3º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes – B),2º cuatrimestre,16:30-17:30,Lunes,MH,,B2,1.1
+21,3º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes – B),2º cuatrimestre,16:30-17:30,Martes,IC,,B1,2.2
+21,3º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes – B),2º cuatrimestre,16:30-17:30,Martes,TSI,,B2,3.5
+21,3º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes – B),2º cuatrimestre,16:30-17:30,Miércoles,TSI,,B1,3.3
+21,3º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes – B),2º cuatrimestre,16:30-17:30,Miércoles,IC,,B2,3.2
+21,3º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes – B),2º cuatrimestre,16:30-17:30,Jueves,MAC,,B1,1.4
+21,3º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes – B),2º cuatrimestre,16:30-17:30,Jueves,AA,,B2,2.7
+21,3º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes – B),2º cuatrimestre,16:30-17:30,Viernes,MH,,B1,1.1
+21,3º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes – B),2º cuatrimestre,16:30-17:30,Viernes,MAC,,B2,1.4
+21,3º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes – B),2º cuatrimestre,17:30-18:30,Lunes,MH,,,0.6
+21,3º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes – B),2º cuatrimestre,17:30-18:30,Martes,IC,,,0.6
+21,3º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes – B),2º cuatrimestre,17:30-18:30,Miércoles,AA,,,0.6
+21,3º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes – B),2º cuatrimestre,17:30-18:30,Jueves,TSI,,,0.6
+21,3º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes – B),2º cuatrimestre,17:30-18:30,Viernes,MAC,,,0.6
+21,3º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes – B),2º cuatrimestre,18:30-19:30,Lunes,MH,,,0.6
+21,3º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes – B),2º cuatrimestre,18:30-19:30,Martes,IC,,,0.6
+21,3º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes – B),2º cuatrimestre,18:30-19:30,Miércoles,AA,,,0.6
+21,3º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes – B),2º cuatrimestre,18:30-19:30,Jueves,TSI,,,0.6
+21,3º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes – B),2º cuatrimestre,18:30-19:30,Viernes,MAC,,,0.6
+22,3º Grado en Ingeniería Informática (Sistemas de Información),2º cuatrimestre,15:30-16:30,Lunes,PW,,,0.7
+22,3º Grado en Ingeniería Informática (Sistemas de Información),2º cuatrimestre,15:30-16:30,Martes,ABD,,,0.7
+22,3º Grado en Ingeniería Informática (Sistemas de Información),2º cuatrimestre,15:30-16:30,Miércoles,ISI,,,0.7
+22,3º Grado en Ingeniería Informática (Sistemas de Información),2º cuatrimestre,15:30-16:30,Jueves,SIE,,,0.7
+22,3º Grado en Ingeniería Informática (Sistemas de Información),2º cuatrimestre,15:30-16:30,Viernes,SMD,,,0.7
+22,3º Grado en Ingeniería Informática (Sistemas de Información),2º cuatrimestre,16:30-17:30,Lunes,PW,,,0.7
+22,3º Grado en Ingeniería Informática (Sistemas de Información),2º cuatrimestre,16:30-17:30,Martes,ABD,,,0.7
+22,3º Grado en Ingeniería Informática (Sistemas de Información),2º cuatrimestre,16:30-17:30,Miércoles,ISI,,,0.7
+22,3º Grado en Ingeniería Informática (Sistemas de Información),2º cuatrimestre,16:30-17:30,Jueves,SIE,,,0.7
+22,3º Grado en Ingeniería Informática (Sistemas de Información),2º cuatrimestre,16:30-17:30,Viernes,SMD,,,0.7
+22,3º Grado en Ingeniería Informática (Sistemas de Información),2º cuatrimestre,17:30-18:30,Lunes,SMD,,A1,3.7
+22,3º Grado en Ingeniería Informática (Sistemas de Información),2º cuatrimestre,17:30-18:30,Lunes,SIE,,A2,1.1
+22,3º Grado en Ingeniería Informática (Sistemas de Información),2º cuatrimestre,17:30-18:30,Martes,PW,,A1,3.3
+22,3º Grado en Ingeniería Informática (Sistemas de Información),2º cuatrimestre,17:30-18:30,Martes,ABD,,A2,2.6
+22,3º Grado en Ingeniería Informática (Sistemas de Información),2º cuatrimestre,17:30-18:30,Miércoles,SIE,,A1,1.1
+22,3º Grado en Ingeniería Informática (Sistemas de Información),2º cuatrimestre,17:30-18:30,Miércoles,PW,,A2,2.4
+22,3º Grado en Ingeniería Informática (Sistemas de Información),2º cuatrimestre,17:30-18:30,Jueves,ABD,,A1,2.3
+22,3º Grado en Ingeniería Informática (Sistemas de Información),2º cuatrimestre,17:30-18:30,Jueves,ISI,,A2,2.4
+22,3º Grado en Ingeniería Informática (Sistemas de Información),2º cuatrimestre,17:30-18:30,Viernes,ISI,,A1,2.7
+22,3º Grado en Ingeniería Informática (Sistemas de Información),2º cuatrimestre,17:30-18:30,Viernes,SMD,,A2,2.6
+22,3º Grado en Ingeniería Informática (Sistemas de Información),2º cuatrimestre,18:30-19:30,Lunes,SMD,,A1,3.7
+22,3º Grado en Ingeniería Informática (Sistemas de Información),2º cuatrimestre,18:30-19:30,Lunes,SIE,,A2,1.1
+22,3º Grado en Ingeniería Informática (Sistemas de Información),2º cuatrimestre,18:30-19:30,Martes,PW,,A1,3.3
+22,3º Grado en Ingeniería Informática (Sistemas de Información),2º cuatrimestre,18:30-19:30,Martes,ABD,,A2,2.6
+22,3º Grado en Ingeniería Informática (Sistemas de Información),2º cuatrimestre,18:30-19:30,Miércoles,SIE,,A1,1.1
+22,3º Grado en Ingeniería Informática (Sistemas de Información),2º cuatrimestre,18:30-19:30,Miércoles,PW,,A2,2.4
+22,3º Grado en Ingeniería Informática (Sistemas de Información),2º cuatrimestre,18:30-19:30,Jueves,ABD,,A1,2.3
+22,3º Grado en Ingeniería Informática (Sistemas de Información),2º cuatrimestre,18:30-19:30,Jueves,ISI,,A2,2.4
+22,3º Grado en Ingeniería Informática (Sistemas de Información),2º cuatrimestre,18:30-19:30,Viernes,ISI,,A1,2.7
+22,3º Grado en Ingeniería Informática (Sistemas de Información),2º cuatrimestre,18:30-19:30,Viernes,SMD,,A2,2.6
+23,3º Grado en Ingeniería Informática (Tecnologías de la Información),2º cuatrimestre,15:30-16:30,Lunes,SWAP,,A1,-1.1
+23,3º Grado en Ingeniería Informática (Tecnologías de la Información),2º cuatrimestre,15:30-16:30,Lunes,SMM,,A2,3.3
+23,3º Grado en Ingeniería Informática (Tecnologías de la Información),2º cuatrimestre,15:30-16:30,Martes,TDRC,,A1,3.4
+23,3º Grado en Ingeniería Informática (Tecnologías de la Información),2º cuatrimestre,15:30-16:30,Martes,CUIA,,A2,2.3
+23,3º Grado en Ingeniería Informática (Tecnologías de la Información),2º cuatrimestre,15:30-16:30,Miércoles,SMM,,A1,2.8
+23,3º Grado en Ingeniería Informática (Tecnologías de la Información),2º cuatrimestre,15:30-16:30,Miércoles,TW,,A2,3.4
+23,3º Grado en Ingeniería Informática (Tecnologías de la Información),2º cuatrimestre,15:30-16:30,Jueves,CUIA,,A1,2.8
+23,3º Grado en Ingeniería Informática (Tecnologías de la Información),2º cuatrimestre,15:30-16:30,Jueves,SWAP,,A2,2.6
+23,3º Grado en Ingeniería Informática (Tecnologías de la Información),2º cuatrimestre,15:30-16:30,Viernes,TW,,A1,2.4
+23,3º Grado en Ingeniería Informática (Tecnologías de la Información),2º cuatrimestre,15:30-16:30,Viernes,TDRC,,A2,3.4
+23,3º Grado en Ingeniería Informática (Tecnologías de la Información),2º cuatrimestre,16:30-17:30,Lunes,SWAP,,A1,-1.1
+23,3º Grado en Ingeniería Informática (Tecnologías de la Información),2º cuatrimestre,16:30-17:30,Lunes,SMM,,A2,3.3
+23,3º Grado en Ingeniería Informática (Tecnologías de la Información),2º cuatrimestre,16:30-17:30,Martes,TDRC,,A1,3.4
+23,3º Grado en Ingeniería Informática (Tecnologías de la Información),2º cuatrimestre,16:30-17:30,Martes,CUIA,,A2,2.3
+23,3º Grado en Ingeniería Informática (Tecnologías de la Información),2º cuatrimestre,16:30-17:30,Miércoles,SMM,,A1,2.8
+23,3º Grado en Ingeniería Informática (Tecnologías de la Información),2º cuatrimestre,16:30-17:30,Miércoles,TW,,A2,3.4
+23,3º Grado en Ingeniería Informática (Tecnologías de la Información),2º cuatrimestre,16:30-17:30,Jueves,CUIA,,A1,2.8
+23,3º Grado en Ingeniería Informática (Tecnologías de la Información),2º cuatrimestre,16:30-17:30,Jueves,SWAP,,A2,2.6
+23,3º Grado en Ingeniería Informática (Tecnologías de la Información),2º cuatrimestre,16:30-17:30,Viernes,TW,,A1,2.4
+23,3º Grado en Ingeniería Informática (Tecnologías de la Información),2º cuatrimestre,16:30-17:30,Viernes,TDRC,,A2,3.4
+23,3º Grado en Ingeniería Informática (Tecnologías de la Información),2º cuatrimestre,17:30-18:30,Lunes,SMM,,,0.7
+23,3º Grado en Ingeniería Informática (Tecnologías de la Información),2º cuatrimestre,17:30-18:30,Martes,CUIA,,,0.7
+23,3º Grado en Ingeniería Informática (Tecnologías de la Información),2º cuatrimestre,17:30-18:30,Miércoles,TW,,,0.7
+23,3º Grado en Ingeniería Informática (Tecnologías de la Información),2º cuatrimestre,17:30-18:30,Jueves,SWAP,,,0.7
+23,3º Grado en Ingeniería Informática (Tecnologías de la Información),2º cuatrimestre,17:30-18:30,Viernes,TDRC,,,0.7
+23,3º Grado en Ingeniería Informática (Tecnologías de la Información),2º cuatrimestre,18:30-19:30,Lunes,SMM,,,0.7
+23,3º Grado en Ingeniería Informática (Tecnologías de la Información),2º cuatrimestre,18:30-19:30,Martes,CUIA,,,0.7
+23,3º Grado en Ingeniería Informática (Tecnologías de la Información),2º cuatrimestre,18:30-19:30,Miércoles,TW,,,0.7
+23,3º Grado en Ingeniería Informática (Tecnologías de la Información),2º cuatrimestre,18:30-19:30,Jueves,SWAP,,,0.7
+23,3º Grado en Ingeniería Informática (Tecnologías de la Información),2º cuatrimestre,18:30-19:30,Viernes,TDRC,,,0.7
+24,4º Grado en Ingeniería Informática (Ingeniería de computadores),1er cuatrimestre,8:30-9:30,Jueves,TR,,,1.3
+24,4º Grado en Ingeniería Informática (Ingeniería de computadores),1er cuatrimestre,8:30-9:30,Viernes,TR,,,1.3
+24,4º Grado en Ingeniería Informática (Ingeniería de computadores),1er cuatrimestre,9:30-10:30,Martes,II,,,3.9
+24,4º Grado en Ingeniería Informática (Ingeniería de computadores),1er cuatrimestre,9:30-10:30,Miércoles,TE,,,1.6
+24,4º Grado en Ingeniería Informática (Ingeniería de computadores),1er cuatrimestre,9:30-10:30,Jueves,TR,,,1.3
+24,4º Grado en Ingeniería Informática (Ingeniería de computadores),1er cuatrimestre,9:30-10:30,Viernes,TR,,,1.3
+24,4º Grado en Ingeniería Informática (Ingeniería de computadores),1er cuatrimestre,10:30-11:30,Martes,II,,,3.9
+24,4º Grado en Ingeniería Informática (Ingeniería de computadores),1er cuatrimestre,10:30-11:30,Miércoles,TE,,,1.6
+24,4º Grado en Ingeniería Informática (Ingeniería de computadores),1er cuatrimestre,10:30-11:30,Jueves,SE,,,3.9
+24,4º Grado en Ingeniería Informática (Ingeniería de computadores),1er cuatrimestre,10:30-11:30,Viernes,CPD,,,1.3
+24,4º Grado en Ingeniería Informática (Ingeniería de computadores),1er cuatrimestre,11:30-12:30,Martes,II,,,3.9
+24,4º Grado en Ingeniería Informática (Ingeniería de computadores),1er cuatrimestre,11:30-12:30,Miércoles,TE,,,3.9
+24,4º Grado en Ingeniería Informática (Ingeniería de computadores),1er cuatrimestre,11:30-12:30,Jueves,SE,,,3.9
+24,4º Grado en Ingeniería Informática (Ingeniería de computadores),1er cuatrimestre,11:30-12:30,Viernes,CPD,,,1.3
+24,4º Grado en Ingeniería Informática (Ingeniería de computadores),1er cuatrimestre,12:30-13:30,Martes,II,,,3.9
+24,4º Grado en Ingeniería Informática (Ingeniería de computadores),1er cuatrimestre,12:30-13:30,Miércoles,TE,,,3.9
+24,4º Grado en Ingeniería Informática (Ingeniería de computadores),1er cuatrimestre,12:30-13:30,Jueves,SE,,,3.9
+24,4º Grado en Ingeniería Informática (Ingeniería de computadores),1er cuatrimestre,12:30-13:30,Viernes,CPD,,,1.3
+24,4º Grado en Ingeniería Informática (Ingeniería de computadores),1er cuatrimestre,13:30-14:30,Jueves,SE,,,3.9
+24,4º Grado en Ingeniería Informática (Ingeniería de computadores),1er cuatrimestre,13:30-14:30,Viernes,CPD,,,1.3
+24,4º Grado en Ingeniería Informática (Ingeniería de computadores),2º cuatrimestre,8:30-9:30,Martes,EISI,,,1.4
+24,4º Grado en Ingeniería Informática (Ingeniería de computadores),2º cuatrimestre,8:30-9:30,Viernes,CEGE,,,1.4
+24,4º Grado en Ingeniería Informática (Ingeniería de computadores),2º cuatrimestre,9:30-10:30,Lunes,MEI,,,2.8
+24,4º Grado en Ingeniería Informática (Ingeniería de computadores),2º cuatrimestre,9:30-10:30,Martes,EISI,,,1.4
+24,4º Grado en Ingeniería Informática (Ingeniería de computadores),2º cuatrimestre,9:30-10:30,Miércoles,EISI,,,1.4
+24,4º Grado en Ingeniería Informática (Ingeniería de computadores),2º cuatrimestre,9:30-10:30,Viernes,CEGE,,,1.4
+24,4º Grado en Ingeniería Informática (Ingeniería de computadores),2º cuatrimestre,10:30-11:30,Lunes,MEI,,,2.8
+24,4º Grado en Ingeniería Informática (Ingeniería de computadores),2º cuatrimestre,10:30-11:30,Martes,CEGE,,,1.4
+24,4º Grado en Ingeniería Informática (Ingeniería de computadores),2º cuatrimestre,10:30-11:30,Miércoles,EISI,,,1.4
+24,4º Grado en Ingeniería Informática (Ingeniería de computadores),2º cuatrimestre,10:30-11:30,Viernes,CII,,,3.4/3.11
+24,4º Grado en Ingeniería Informática (Ingeniería de computadores),2º cuatrimestre,11:30-12:30,Lunes,MEI,,,1.1
+24,4º Grado en Ingeniería Informática (Ingeniería de computadores),2º cuatrimestre,11:30-12:30,Martes,CEGE,,,1.4
+24,4º Grado en Ingeniería Informática (Ingeniería de computadores),2º cuatrimestre,11:30-12:30,Miércoles,DI,,,1.4
+24,4º Grado en Ingeniería Informática (Ingeniería de computadores),2º cuatrimestre,11:30-12:30,Viernes,CII,,,3.4/3.11
+24,4º Grado en Ingeniería Informática (Ingeniería de computadores),2º cuatrimestre,12:30-13:30,Lunes,MEI,,,1.1
+24,4º Grado en Ingeniería Informática (Ingeniería de computadores),2º cuatrimestre,12:30-13:30,Martes,DI,,,1.4
+24,4º Grado en Ingeniería Informática (Ingeniería de computadores),2º cuatrimestre,12:30-13:30,Miércoles,DI,,,1.4
+24,4º Grado en Ingeniería Informática (Ingeniería de computadores),2º cuatrimestre,12:30-13:30,Viernes,CII,,,3.4
+24,4º Grado en Ingeniería Informática (Ingeniería de computadores),2º cuatrimestre,13:30-14:30,Martes,DI,,,1.4
+24,4º Grado en Ingeniería Informática (Ingeniería de computadores),2º cuatrimestre,13:30-14:30,Viernes,CII,,,3.4
+25,4º Grado en Ingeniería Informática (Ingeniería del Software),1er cuatrimestre,8:30-9:30,Jueves,DGP,,1,2.6
+25,4º Grado en Ingeniería Informática (Ingeniería del Software),1er cuatrimestre,8:30-9:30,Jueves,MDA,,2,-1.2
+25,4º Grado en Ingeniería Informática (Ingeniería del Software),1er cuatrimestre,8:30-9:30,Jueves,DBA,,3,3.1
+25,4º Grado en Ingeniería Informática (Ingeniería del Software),1er cuatrimestre,8:30-9:30,Jueves,DGP,,4,2.7
+25,4º Grado en Ingeniería Informática (Ingeniería del Software),1er cuatrimestre,8:30-9:30,Viernes,MDA,,,0.5
+25,4º Grado en Ingeniería Informática (Ingeniería del Software),1er cuatrimestre,9:30-10:30,Lunes,PGV,,,2.6
+25,4º Grado en Ingeniería Informática (Ingeniería del Software),1er cuatrimestre,9:30-10:30,Martes,SSO,,,1.1
+25,4º Grado en Ingeniería Informática (Ingeniería del Software),1er cuatrimestre,9:30-10:30,Miércoles,LP,,,2.7
+25,4º Grado en Ingeniería Informática (Ingeniería del Software),1er cuatrimestre,9:30-10:30,Jueves,DGP,,1,2.6
+25,4º Grado en Ingeniería Informática (Ingeniería del Software),1er cuatrimestre,9:30-10:30,Jueves,MDA,,2,-1.2
+25,4º Grado en Ingeniería Informática (Ingeniería del Software),1er cuatrimestre,9:30-10:30,Jueves,DBA,,3,3.1
+25,4º Grado en Ingeniería Informática (Ingeniería del Software),1er cuatrimestre,9:30-10:30,Jueves,DGP,,4,2.7
+25,4º Grado en Ingeniería Informática (Ingeniería del Software),1er cuatrimestre,9:30-10:30,Viernes,MDA,,,0.5
+25,4º Grado en Ingeniería Informática (Ingeniería del Software),1er cuatrimestre,10:30-11:30,Lunes,PGV,,,2.6
+25,4º Grado en Ingeniería Informática (Ingeniería del Software),1er cuatrimestre,10:30-11:30,Martes,SSO,,,1.1
+25,4º Grado en Ingeniería Informática (Ingeniería del Software),1er cuatrimestre,10:30-11:30,Miércoles,LP,,,2.7
+25,4º Grado en Ingeniería Informática (Ingeniería del Software),1er cuatrimestre,10:30-11:30,Jueves,DGP,,,0.5
+25,4º Grado en Ingeniería Informática (Ingeniería del Software),1er cuatrimestre,10:30-11:30,Viernes,MDA,,1,-1.2
+25,4º Grado en Ingeniería Informática (Ingeniería del Software),1er cuatrimestre,10:30-11:30,Viernes,DBA,,2,2.1
+25,4º Grado en Ingeniería Informática (Ingeniería del Software),1er cuatrimestre,10:30-11:30,Viernes,DGP,,3,2.6
+25,4º Grado en Ingeniería Informática (Ingeniería del Software),1er cuatrimestre,11:30-12:30,Lunes,PGV,,,1.8
+25,4º Grado en Ingeniería Informática (Ingeniería del Software),1er cuatrimestre,11:30-12:30,Martes,SSO,,,3.5
+25,4º Grado en Ingeniería Informática (Ingeniería del Software),1er cuatrimestre,11:30-12:30,Miércoles,LP,,,2.7
+25,4º Grado en Ingeniería Informática (Ingeniería del Software),1er cuatrimestre,11:30-12:30,Jueves,DGP,,,0.5
+25,4º Grado en Ingeniería Informática (Ingeniería del Software),1er cuatrimestre,11:30-12:30,Viernes,MDA,,1,-1.2
+25,4º Grado en Ingeniería Informática (Ingeniería del Software),1er cuatrimestre,11:30-12:30,Viernes,DBA,,2,2.4
+25,4º Grado en Ingeniería Informática (Ingeniería del Software),1er cuatrimestre,11:30-12:30,Viernes,DGP,,3,2.6
+25,4º Grado en Ingeniería Informática (Ingeniería del Software),1er cuatrimestre,12:30-13:30,Lunes,PGV,,,1.8
+25,4º Grado en Ingeniería Informática (Ingeniería del Software),1er cuatrimestre,12:30-13:30,Martes,SSO,,,3.5
+25,4º Grado en Ingeniería Informática (Ingeniería del Software),1er cuatrimestre,12:30-13:30,Miércoles,LP,,,2.7
+25,4º Grado en Ingeniería Informática (Ingeniería del Software),1er cuatrimestre,12:30-13:30,Jueves,DBA,,1,3.1
+25,4º Grado en Ingeniería Informática (Ingeniería del Software),1er cuatrimestre,12:30-13:30,Jueves,DGP,,2,2.6
+25,4º Grado en Ingeniería Informática (Ingeniería del Software),1er cuatrimestre,12:30-13:30,Jueves,MDA,,3,-1.2
+25,4º Grado en Ingeniería Informática (Ingeniería del Software),1er cuatrimestre,12:30-13:30,Viernes,DBA,,,0.5
+25,4º Grado en Ingeniería Informática (Ingeniería del Software),1er cuatrimestre,13:30-14:30,Jueves,DBA,,1,3.1
+25,4º Grado en Ingeniería Informática (Ingeniería del Software),1er cuatrimestre,13:30-14:30,Jueves,DGP,,2,2.6
+25,4º Grado en Ingeniería Informática (Ingeniería del Software),1er cuatrimestre,13:30-14:30,Jueves,MDA,,3,-1.2
+25,4º Grado en Ingeniería Informática (Ingeniería del Software),1er cuatrimestre,13:30-14:30,Viernes,DBA,,,0.5
+25,4º Grado en Ingeniería Informática (Ingeniería del Software),2º cuatrimestre,8:30-9:30,Martes,EISI,,,1.4
+25,4º Grado en Ingeniería Informática (Ingeniería del Software),2º cuatrimestre,8:30-9:30,Viernes,CEGE,,,1.4
+25,4º Grado en Ingeniería Informática (Ingeniería del Software),2º cuatrimestre,9:30-10:30,Lunes,AO,,,2.2
+25,4º Grado en Ingeniería Informática (Ingeniería del Software),2º cuatrimestre,9:30-10:30,Martes,EISI,,,1.4
+25,4º Grado en Ingeniería Informática (Ingeniería del Software),2º cuatrimestre,9:30-10:30,Miércoles,EISI,,,1.4
+25,4º Grado en Ingeniería Informática (Ingeniería del Software),2º cuatrimestre,9:30-10:30,Jueves,NTP,,,2.7
+25,4º Grado en Ingeniería Informática (Ingeniería del Software),2º cuatrimestre,9:30-10:30,Viernes,CEGE,,,1.4
+25,4º Grado en Ingeniería Informática (Ingeniería del Software),2º cuatrimestre,10:30-11:30,Lunes,AO,,,2.2
+25,4º Grado en Ingeniería Informática (Ingeniería del Software),2º cuatrimestre,10:30-11:30,Martes,CEGE,,,1.4
+25,4º Grado en Ingeniería Informática (Ingeniería del Software),2º cuatrimestre,10:30-11:30,Miércoles,EISI,,,1.4
+25,4º Grado en Ingeniería Informática (Ingeniería del Software),2º cuatrimestre,10:30-11:30,Jueves,NTP,,,2.7
+25,4º Grado en Ingeniería Informática (Ingeniería del Software),2º cuatrimestre,10:30-11:30,Viernes,PPR,,,1.4
+25,4º Grado en Ingeniería Informática (Ingeniería del Software),2º cuatrimestre,11:30-12:30,Lunes,AO,,,2.2
+25,4º Grado en Ingeniería Informática (Ingeniería del Software),2º cuatrimestre,11:30-12:30,Martes,CEGE,,,1.4
+25,4º Grado en Ingeniería Informática (Ingeniería del Software),2º cuatrimestre,11:30-12:30,Miércoles,DI,,,1.4
+25,4º Grado en Ingeniería Informática (Ingeniería del Software),2º cuatrimestre,11:30-12:30,Jueves,PPR,,,2.6
+25,4º Grado en Ingeniería Informática (Ingeniería del Software),2º cuatrimestre,11:30-12:30,Viernes,PPR,,,1.4
+25,4º Grado en Ingeniería Informática (Ingeniería del Software),2º cuatrimestre,12:30-13:30,Lunes,AO,,,2.2
+25,4º Grado en Ingeniería Informática (Ingeniería del Software),2º cuatrimestre,12:30-13:30,Martes,DI,,,1.4
+25,4º Grado en Ingeniería Informática (Ingeniería del Software),2º cuatrimestre,12:30-13:30,Miércoles,DI,,,1.4
+25,4º Grado en Ingeniería Informática (Ingeniería del Software),2º cuatrimestre,12:30-13:30,Jueves,PPR,,,2.6
+25,4º Grado en Ingeniería Informática (Ingeniería del Software),2º cuatrimestre,12:30-13:30,Viernes,NTP,,,2.7
+25,4º Grado en Ingeniería Informática (Ingeniería del Software),2º cuatrimestre,13:30-14:30,Martes,DI,,,1.4
+25,4º Grado en Ingeniería Informática (Ingeniería del Software),2º cuatrimestre,13:30-14:30,Viernes,NTP,,,2.7
+26,4º Grado en Ingeniría Informática (Computación y Sistemas Inteligentes),1er cuatrimestre,8:30-9:30,Jueves,NPI,,,0.5
+26,4º Grado en Ingeniría Informática (Computación y Sistemas Inteligentes),1er cuatrimestre,8:30-9:30,Viernes,PL,,A1,2.8
+26,4º Grado en Ingeniría Informática (Computación y Sistemas Inteligentes),1er cuatrimestre,8:30-9:30,Viernes,VC,,A2,2.6
+26,4º Grado en Ingeniría Informática (Computación y Sistemas Inteligentes),1er cuatrimestre,8:30-9:30,Viernes,NPI,,A3,2.7
+26,4º Grado en Ingeniría Informática (Computación y Sistemas Inteligentes),1er cuatrimestre,9:30-10:30,Lunes,PTC,,,1.8
+26,4º Grado en Ingeniría Informática (Computación y Sistemas Inteligentes),1er cuatrimestre,9:30-10:30,Martes,TIC,,,2.3
+26,4º Grado en Ingeniría Informática (Computación y Sistemas Inteligentes),1er cuatrimestre,9:30-10:30,Miércoles,TIC,,,1.1
+26,4º Grado en Ingeniría Informática (Computación y Sistemas Inteligentes),1er cuatrimestre,9:30-10:30,Jueves,NPI,,,0.5
+26,4º Grado en Ingeniría Informática (Computación y Sistemas Inteligentes),1er cuatrimestre,9:30-10:30,Viernes,PL,,A1,2.8
+26,4º Grado en Ingeniría Informática (Computación y Sistemas Inteligentes),1er cuatrimestre,9:30-10:30,Viernes,VC,,A2,2.6
+26,4º Grado en Ingeniría Informática (Computación y Sistemas Inteligentes),1er cuatrimestre,9:30-10:30,Viernes,NPI,,A3,2.7
+26,4º Grado en Ingeniría Informática (Computación y Sistemas Inteligentes),1er cuatrimestre,10:30-11:30,Lunes,PTC,,,1.8
+26,4º Grado en Ingeniría Informática (Computación y Sistemas Inteligentes),1er cuatrimestre,10:30-11:30,Martes,TIC,,,2.3
+26,4º Grado en Ingeniría Informática (Computación y Sistemas Inteligentes),1er cuatrimestre,10:30-11:30,Miércoles,TIC,,,1.1
+26,4º Grado en Ingeniría Informática (Computación y Sistemas Inteligentes),1er cuatrimestre,10:30-11:30,Jueves,VC,,A1,3.8
+26,4º Grado en Ingeniría Informática (Computación y Sistemas Inteligentes),1er cuatrimestre,10:30-11:30,Jueves,NPI,,A2,2.7
+26,4º Grado en Ingeniría Informática (Computación y Sistemas Inteligentes),1er cuatrimestre,10:30-11:30,Jueves,PL,,A3,2.8
+26,4º Grado en Ingeniría Informática (Computación y Sistemas Inteligentes),1er cuatrimestre,10:30-11:30,Viernes,PL,,,0.5
+26,4º Grado en Ingeniría Informática (Computación y Sistemas Inteligentes),1er cuatrimestre,11:30-12:30,Lunes,SS,,,2.7
+26,4º Grado en Ingeniría Informática (Computación y Sistemas Inteligentes),1er cuatrimestre,11:30-12:30,Martes,SS,,,0.1
+26,4º Grado en Ingeniría Informática (Computación y Sistemas Inteligentes),1er cuatrimestre,11:30-12:30,Miércoles,PTC,,,3.5
+26,4º Grado en Ingeniría Informática (Computación y Sistemas Inteligentes),1er cuatrimestre,11:30-12:30,Jueves,VC,,A1,3.8
+26,4º Grado en Ingeniría Informática (Computación y Sistemas Inteligentes),1er cuatrimestre,11:30-12:30,Jueves,NPI,,A2,2.7
+26,4º Grado en Ingeniría Informática (Computación y Sistemas Inteligentes),1er cuatrimestre,11:30-12:30,Jueves,PL,,A3,2.8
+26,4º Grado en Ingeniría Informática (Computación y Sistemas Inteligentes),1er cuatrimestre,11:30-12:30,Viernes,PL,,,0.5
+26,4º Grado en Ingeniría Informática (Computación y Sistemas Inteligentes),1er cuatrimestre,12:30-13:30,Lunes,SS,,,2.7
+26,4º Grado en Ingeniría Informática (Computación y Sistemas Inteligentes),1er cuatrimestre,12:30-13:30,Martes,SS,,,0.1
+26,4º Grado en Ingeniría Informática (Computación y Sistemas Inteligentes),1er cuatrimestre,12:30-13:30,Miércoles,PTC,,,3.5
+26,4º Grado en Ingeniría Informática (Computación y Sistemas Inteligentes),1er cuatrimestre,12:30-13:30,Jueves,VC,,,0.5
+26,4º Grado en Ingeniría Informática (Computación y Sistemas Inteligentes),1er cuatrimestre,12:30-13:30,Viernes,NPI,,A1,2.7
+26,4º Grado en Ingeniría Informática (Computación y Sistemas Inteligentes),1er cuatrimestre,12:30-13:30,Viernes,PL,,A2,2.6
+26,4º Grado en Ingeniría Informática (Computación y Sistemas Inteligentes),1er cuatrimestre,12:30-13:30,Viernes,VC,,A3,3.2
+26,4º Grado en Ingeniría Informática (Computación y Sistemas Inteligentes),1er cuatrimestre,13:30-14:30,Jueves,VC,,,0.5
+26,4º Grado en Ingeniría Informática (Computación y Sistemas Inteligentes),1er cuatrimestre,13:30-14:30,Viernes,NPI,,A1,2.7
+26,4º Grado en Ingeniría Informática (Computación y Sistemas Inteligentes),1er cuatrimestre,13:30-14:30,Viernes,PL,,A2,2.6
+26,4º Grado en Ingeniría Informática (Computación y Sistemas Inteligentes),1er cuatrimestre,13:30-14:30,Viernes,VC,,A3,3.2
+26,4º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes),2º cuatrimestre,8:30-9:30,Martes,EISI,,,1.4
+26,4º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes),2º cuatrimestre,8:30-9:30,Viernes,CEGE,,,1.4
+26,4º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes),2º cuatrimestre,9:30-10:30,Lunes,RI,,,1.8
+26,4º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes),2º cuatrimestre,9:30-10:30,Martes,EISI,,,1.4
+26,4º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes),2º cuatrimestre,9:30-10:30,Miércoles,EISI,,,1.4
+26,4º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes),2º cuatrimestre,9:30-10:30,Jueves,PLD,,,1.3
+26,4º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes),2º cuatrimestre,9:30-10:30,Viernes,CEGE,,,1.4
+26,4º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes),2º cuatrimestre,10:30-11:30,Lunes,RI,,,1.8
+26,4º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes),2º cuatrimestre,10:30-11:30,Martes,CEGE,,,1.4
+26,4º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes),2º cuatrimestre,10:30-11:30,Miércoles,EISI,,,1.4
+26,4º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes),2º cuatrimestre,10:30-11:30,Jueves,PLD,,,1.3
+26,4º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes),2º cuatrimestre,10:30-11:30,Viernes,CRIP,,,2.2
+26,4º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes),2º cuatrimestre,11:30-12:30,Lunes,RI,,,3.11/3.7
+26,4º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes),2º cuatrimestre,11:30-12:30,Martes,CEGE,,,1.4
+26,4º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes),2º cuatrimestre,11:30-12:30,Miércoles,DI,,,1.4
+26,4º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes),2º cuatrimestre,11:30-12:30,Jueves,PLD,,,3.5
+26,4º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes),2º cuatrimestre,11:30-12:30,Viernes,CRIP,,,2.2
+26,4º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes),2º cuatrimestre,12:30-13:30,Lunes,RI,,,3.11/3.7
+26,4º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes),2º cuatrimestre,12:30-13:30,Martes,DI,,,1.4
+26,4º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes),2º cuatrimestre,12:30-13:30,Miércoles,DI,,,1.4
+26,4º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes),2º cuatrimestre,12:30-13:30,Jueves,PLD,,,3.5
+26,4º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes),2º cuatrimestre,12:30-13:30,Viernes,CRIP,,,1.7
+26,4º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes),2º cuatrimestre,13:30-14:30,Martes,DI,,,1.4
+26,4º Grado en Ingeniería Informática (Computación y Sistemas Inteligentes),2º cuatrimestre,13:30-14:30,Viernes,CRIP,,,1.7
+27,4º Grado en Ingeniería Informática (Sistemas de Información),1er cuatrimestre,8:30-9:30,Jueves,RI,,,1.5
+27,4º Grado en Ingeniería Informática (Sistemas de Información),1er cuatrimestre,8:30-9:30,Viernes,IN,,A1,2.1
+27,4º Grado en Ingeniería Informática (Sistemas de Información),1er cuatrimestre,8:30-9:30,Viernes,RI,,A2,3.1
+27,4º Grado en Ingeniería Informática (Sistemas de Información),1er cuatrimestre,9:30-10:30,Lunes,RSC,,,1.5
+27,4º Grado en Ingeniería Informática (Sistemas de Información),1er cuatrimestre,9:30-10:30,Martes,SIG,,,1.5
+27,4º Grado en Ingeniería Informática (Sistemas de Información),1er cuatrimestre,9:30-10:30,Miércoles,GRD,,,1.2
+27,4º Grado en Ingeniería Informática (Sistemas de Información),1er cuatrimestre,9:30-10:30,Jueves,RI,,,1.5
+27,4º Grado en Ingeniería Informática (Sistemas de Información),1er cuatrimestre,9:30-10:30,Viernes,IN,,A1,2.1
+27,4º Grado en Ingeniería Informática (Sistemas de Información),1er cuatrimestre,9:30-10:30,Viernes,RI,,A2,3.1
+27,4º Grado en Ingeniería Informática (Sistemas de Información),1er cuatrimestre,10:30-11:30,Lunes,RSC,,,1.5
+27,4º Grado en Ingeniería Informática (Sistemas de Información),1er cuatrimestre,10:30-11:30,Martes,SIG,,,1.5
+27,4º Grado en Ingeniería Informática (Sistemas de Información),1er cuatrimestre,10:30-11:30,Miércoles,GRD,,,1.2
+27,4º Grado en Ingeniería Informática (Sistemas de Información),1er cuatrimestre,10:30-11:30,Jueves,BDD,,A1,2.6
+27,4º Grado en Ingeniería Informática (Sistemas de Información),1er cuatrimestre,10:30-11:30,Jueves,IN,,A2,3.1
+27,4º Grado en Ingeniería Informática (Sistemas de Información),1er cuatrimestre,10:30-11:30,Viernes,BDD,,,1.5
+27,4º Grado en Ingeniería Informática (Sistemas de Información),1er cuatrimestre,11:30-12:30,Lunes,RSC,,,1.5
+27,4º Grado en Ingeniería Informática (Sistemas de Información),1er cuatrimestre,11:30-12:30,Martes,SIG,,,1.5
+27,4º Grado en Ingeniería Informática (Sistemas de Información),1er cuatrimestre,11:30-12:30,Miércoles,GRD,,,1.2
+27,4º Grado en Ingeniería Informática (Sistemas de Información),1er cuatrimestre,11:30-12:30,Jueves,BDD,,A1,2.6
+27,4º Grado en Ingeniería Informática (Sistemas de Información),1er cuatrimestre,11:30-12:30,Jueves,IN,,A2,3.1
+27,4º Grado en Ingeniería Informática (Sistemas de Información),1er cuatrimestre,11:30-12:30,Viernes,BDD,,,1.5
+27,4º Grado en Ingeniería Informática (Sistemas de Información),1er cuatrimestre,12:30-13:30,Lunes,RSC,,,1.5
+27,4º Grado en Ingeniería Informática (Sistemas de Información),1er cuatrimestre,12:30-13:30,Martes,SIG,,,1.5
+27,4º Grado en Ingeniería Informática (Sistemas de Información),1er cuatrimestre,12:30-13:30,Miércoles,GRD,,,1.2
+27,4º Grado en Ingeniería Informática (Sistemas de Información),1er cuatrimestre,12:30-13:30,Jueves,IN,,,1.5
+27,4º Grado en Ingeniería Informática (Sistemas de Información),1er cuatrimestre,12:30-13:30,Viernes,RI,,A1,2.1
+27,4º Grado en Ingeniería Informática (Sistemas de Información),1er cuatrimestre,12:30-13:30,Viernes,BDD,,A2,2.6
+27,4º Grado en Ingeniería Informática (Sistemas de Información),1er cuatrimestre,13:30-14:30,Jueves,IN,,,1.5
+27,4º Grado en Ingeniería Informática (Sistemas de Información),1er cuatrimestre,13:30-14:30,Viernes,RI,,A1,2.1
+27,4º Grado en Ingeniería Informática (Sistemas de Información),1er cuatrimestre,13:30-14:30,Viernes,BDD,,A2,2.6
+27,4º Grado en Ingeniería Informática (Sistemas de Información),2º cuatrimestre,8:30-9:30,Martes,EISI,,,1.4
+27,4º Grado en Ingeniería Informática (Sistemas de Información),2º cuatrimestre,8:30-9:30,Viernes,CEGE,,,1.4
+27,4º Grado en Ingeniería Informática (Sistemas de Información),2º cuatrimestre,9:30-10:30,Lunes,SCGC,,,3.4
+27,4º Grado en Ingeniería Informática (Sistemas de Información),2º cuatrimestre,9:30-10:30,Martes,EISI,,,1.4
+27,4º Grado en Ingeniería Informática (Sistemas de Información),2º cuatrimestre,9:30-10:30,Miércoles,EISI,,,1.4
+27,4º Grado en Ingeniería Informática (Sistemas de Información),2º cuatrimestre,9:30-10:30,Jueves,PDIH,,,1.4
+27,4º Grado en Ingeniería Informática (Sistemas de Información),2º cuatrimestre,9:30-10:30,Viernes,CEGE,,,1.4
+27,4º Grado en Ingeniería Informática (Sistemas de Información),2º cuatrimestre,10:30-11:30,Lunes,SCGC,,,3.4
+27,4º Grado en Ingeniería Informática (Sistemas de Información),2º cuatrimestre,10:30-11:30,Martes,CEGE,,,1.4
+27,4º Grado en Ingeniería Informática (Sistemas de Información),2º cuatrimestre,10:30-11:30,Miércoles,EISI,,,1.4
+27,4º Grado en Ingeniería Informática (Sistemas de Información),2º cuatrimestre,10:30-11:30,Jueves,PDIH,,,1.4
+27,4º Grado en Ingeniería Informática (Sistemas de Información),2º cuatrimestre,10:30-11:30,Viernes,PDIH,,,2.7
+27,4º Grado en Ingeniería Informática (Sistemas de Información),2º cuatrimestre,11:30-12:30,Lunes,SCGC,,,3.4
+27,4º Grado en Ingeniería Informática (Sistemas de Información),2º cuatrimestre,11:30-12:30,Martes,CEGE,,,1.4
+27,4º Grado en Ingeniería Informática (Sistemas de Información),2º cuatrimestre,11:30-12:30,Miércoles,DI,,,1.4
+27,4º Grado en Ingeniería Informática (Sistemas de Información),2º cuatrimestre,11:30-12:30,Viernes,PDIH,,,2.7
+27,4º Grado en Ingeniería Informática (Sistemas de Información),2º cuatrimestre,12:30-13:30,Lunes,SCGC,,,3.4
+27,4º Grado en Ingeniería Informática (Sistemas de Información),2º cuatrimestre,12:30-13:30,Martes,DI,,,1.4
+27,4º Grado en Ingeniería Informática (Sistemas de Información),2º cuatrimestre,12:30-13:30,Miércoles,DI,,,1.4
+27,4º Grado en Ingeniería Informática (Sistemas de Información),2º cuatrimestre,13:30-14:30,Martes,DI,,,1.4
+28,4º Grado en Ingeniería Informática (Tecnologías de la Información),1er cuatrimestre,8:30-9:30,Jueves,IV,,A1,3.8
+28,4º Grado en Ingeniería Informática (Tecnologías de la Información),1er cuatrimestre,8:30-9:30,Jueves,DAI,,A2,2.8
+28,4º Grado en Ingeniería Informática (Tecnologías de la Información),1er cuatrimestre,8:30-9:30,Viernes,SPSI,,,1.5
+28,4º Grado en Ingeniería Informática (Tecnologías de la Información),1er cuatrimestre,9:30-10:30,Martes,TID,,,1.2
+28,4º Grado en Ingeniería Informática (Tecnologías de la Información),1er cuatrimestre,9:30-10:30,Miércoles,CRIM,,,1.7
+28,4º Grado en Ingeniería Informática (Tecnologías de la Información),1er cuatrimestre,9:30-10:30,Jueves,IV,,A1,3.8
+28,4º Grado en Ingeniería Informática (Tecnologías de la Información),1er cuatrimestre,9:30-10:30,Jueves,DAI,,A2,2.8
+28,4º Grado en Ingeniería Informática (Tecnologías de la Información),1er cuatrimestre,9:30-10:30,Viernes,SPSI,,,1.5
+28,4º Grado en Ingeniería Informática (Tecnologías de la Información),1er cuatrimestre,10:30-11:30,Martes,TID,,,1.2
+28,4º Grado en Ingeniería Informática (Tecnologías de la Información),1er cuatrimestre,10:30-11:30,Miércoles,CRIM,,,1.7
+28,4º Grado en Ingeniería Informática (Tecnologías de la Información),1er cuatrimestre,10:30-11:30,Jueves,IV,,,1.5
+28,4º Grado en Ingeniería Informática (Tecnologías de la Información),1er cuatrimestre,10:30-11:30,Viernes,DAI,,A1,3.9
+28,4º Grado en Ingeniería Informática (Tecnologías de la Información),1er cuatrimestre,10:30-11:30,Viernes,SPSI,,A2,2.7
+28,4º Grado en Ingeniería Informática (Tecnologías de la Información),1er cuatrimestre,11:30-12:30,Martes,TID,,,1.2
+28,4º Grado en Ingeniería Informática (Tecnologías de la Información),1er cuatrimestre,11:30-12:30,Miércoles,CRIM,,,1.7
+28,4º Grado en Ingeniería Informática (Tecnologías de la Información),1er cuatrimestre,11:30-12:30,Jueves,IV,,,1.5
+28,4º Grado en Ingeniería Informática (Tecnologías de la Información),1er cuatrimestre,11:30-12:30,Viernes,DAI,,A1,3.9
+28,4º Grado en Ingeniería Informática (Tecnologías de la Información),1er cuatrimestre,11:30-12:30,Viernes,SPSI,,A2,2.7
+28,4º Grado en Ingeniería Informática (Tecnologías de la Información),1er cuatrimestre,12:30-13:30,Martes,TID,,,1.2
+28,4º Grado en Ingeniería Informática (Tecnologías de la Información),1er cuatrimestre,12:30-13:30,Miércoles,CRIM,,,1.7
+28,4º Grado en Ingeniería Informática (Tecnologías de la Información),1er cuatrimestre,12:30-13:30,Jueves,SPSI,,A1,2.7
+28,4º Grado en Ingeniería Informática (Tecnologías de la Información),1er cuatrimestre,12:30-13:30,Jueves,IV,,A2,3.6
+28,4º Grado en Ingeniería Informática (Tecnologías de la Información),1er cuatrimestre,12:30-13:30,Jueves,DAI,,A3,2.8
+28,4º Grado en Ingeniería Informática (Tecnologías de la Información),1er cuatrimestre,12:30-13:30,Viernes,DAI,,,1.5
+28,4º Grado en Ingeniería Informática (Tecnologías de la Información),1er cuatrimestre,13:30-14:30,Jueves,SPSI,,A1,2.7
+28,4º Grado en Ingeniería Informática (Tecnologías de la Información),1er cuatrimestre,13:30-14:30,Jueves,IV,,A2,3.6
+28,4º Grado en Ingeniería Informática (Tecnologías de la Información),1er cuatrimestre,13:30-14:30,Jueves,DAI,,A3,2.8
+28,4º Grado en Ingeniería Informática (Tecnologías de la Información),1er cuatrimestre,13:30-14:30,Viernes,DAI,,,1.5
+28,4º Grado en Ingeniería Informática (Tecnologías de la Información),2º cuatrimestre,8:30-9:30,Martes,EISI,,,1.4
+28,4º Grado en Ingeniería Informática (Tecnologías de la Información),2º cuatrimestre,8:30-9:30,Viernes,CEGE,,,1.4
+28,4º Grado en Ingeniería Informática (Tecnologías de la Información),2º cuatrimestre,9:30-10:30,Lunes,RMS,,,3.7
+28,4º Grado en Ingeniería Informática (Tecnologías de la Información),2º cuatrimestre,9:30-10:30,Martes,EISI,,,1.4
+28,4º Grado en Ingeniería Informática (Tecnologías de la Información),2º cuatrimestre,9:30-10:30,Miércoles,EISI,,,1.4
+28,4º Grado en Ingeniería Informática (Tecnologías de la Información),2º cuatrimestre,9:30-10:30,Jueves,PDS,,,1.5
+28,4º Grado en Ingeniería Informática (Tecnologías de la Información),2º cuatrimestre,9:30-10:30,Viernes,CEGE,,,1.4
+28,4º Grado en Ingeniería Informática (Tecnologías de la Información),2º cuatrimestre,10:30-11:30,Lunes,RMS,,,3.7
+28,4º Grado en Ingeniería Informática (Tecnologías de la Información),2º cuatrimestre,10:30-11:30,Martes,CEGE,,,1.4
+28,4º Grado en Ingeniería Informática (Tecnologías de la Información),2º cuatrimestre,10:30-11:30,Miércoles,EISI,,,1.4
+28,4º Grado en Ingeniería Informática (Tecnologías de la Información),2º cuatrimestre,10:30-11:30,Jueves,PDS,,,1.5
+28,4º Grado en Ingeniería Informática (Tecnologías de la Información),2º cuatrimestre,10:30-11:30,Viernes,PDM,,,2.8
+28,4º Grado en Ingeniería Informática (Tecnologías de la Información),2º cuatrimestre,11:30-12:30,Lunes,RMS,,,1.7
+28,4º Grado en Ingeniería Informática (Tecnologías de la Información),2º cuatrimestre,11:30-12:30,Martes,CEGE,,,1.4
+28,4º Grado en Ingeniería Informática (Tecnologías de la Información),2º cuatrimestre,11:30-12:30,Miércoles,DI,,,1.4
+28,4º Grado en Ingeniería Informática (Tecnologías de la Información),2º cuatrimestre,11:30-12:30,Jueves,PDS,,,3.2
+28,4º Grado en Ingeniería Informática (Tecnologías de la Información),2º cuatrimestre,11:30-12:30,Viernes,PDM,,,2.8
+28,4º Grado en Ingeniería Informática (Tecnologías de la Información),2º cuatrimestre,12:30-13:30,Lunes,RMS,,,1.7
+28,4º Grado en Ingeniería Informática (Tecnologías de la Información),2º cuatrimestre,12:30-13:30,Martes,DI,,,1.4
+28,4º Grado en Ingeniería Informática (Tecnologías de la Información),2º cuatrimestre,12:30-13:30,Miércoles,DI,,,1.4
+28,4º Grado en Ingeniería Informática (Tecnologías de la Información),2º cuatrimestre,12:30-13:30,Jueves,PDS,,,3.2
+28,4º Grado en Ingeniería Informática (Tecnologías de la Información),2º cuatrimestre,12:30-13:30,Viernes,PDM,,,2.8
+28,4º Grado en Ingeniería Informática (Tecnologías de la Información),2º cuatrimestre,13:30-14:30,Martes,DI,,,1.4
+28,4º Grado en Ingeniería Informática (Tecnologías de la Información),2º cuatrimestre,13:30-14:30,Viernes,PDM,,,2.8
+29,4º Grado en Ingeniería Informática (Formación Complementaria),2º cuatrimestre,8:30-9:30,Martes,EISI,,,1.4
+29,4º Grado en Ingeniería Informática (Formación Complementaria),2º cuatrimestre,8:30-9:30,Viernes,CEGE,,,1.4
+29,4º Grado en Ingeniería Informática (Formación Complementaria),2º cuatrimestre,9:30-10:30,Martes,EISI,,,1.4
+29,4º Grado en Ingeniería Informática (Formación Complementaria),2º cuatrimestre,9:30-10:30,Miércoles,EISI,,,1.4
+29,4º Grado en Ingeniería Informática (Formación Complementaria),2º cuatrimestre,9:30-10:30,Viernes,CEGE,,,1.4
+29,4º Grado en Ingeniería Informática (Formación Complementaria),2º cuatrimestre,10:30-11:30,Martes,CEGE,,,1.4
+29,4º Grado en Ingeniería Informática (Formación Complementaria),2º cuatrimestre,10:30-11:30,Miércoles,EISI,,,1.4
+29,4º Grado en Ingeniería Informática (Formación Complementaria),2º cuatrimestre,11:30-12:30,Martes,CEGE,,,1.4
+29,4º Grado en Ingeniería Informática (Formación Complementaria),2º cuatrimestre,11:30-12:30,Miércoles,DI,,,1.4
+29,4º Grado en Ingeniería Informática (Formación Complementaria),2º cuatrimestre,12:30-13:30,Martes,DI,,,1.4
+29,4º Grado en Ingeniería Informática (Formación Complementaria),2º cuatrimestre,12:30-13:30,Miércoles,DI,,,1.4
+29,4º Grado en Ingeniería Informática (Formación Complementaria),2º cuatrimestre,13:30-14:30,Martes,DI,,,1.4
