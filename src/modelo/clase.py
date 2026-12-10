@@ -1,12 +1,11 @@
 from dataclasses import dataclass
 
 from .franja_horaria import FranjaHoraria
+from .grupo_asignatura import GrupoAsignatura
 
 
 @dataclass(frozen=True)
 class Clase:
-    asignatura: str
-    grupo: str
-    subgrupo: str | None
+    grupo: GrupoAsignatura
     franja: FranjaHoraria
     aula: str

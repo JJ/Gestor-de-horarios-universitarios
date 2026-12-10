@@ -2,7 +2,7 @@ from dataclasses import dataclass
 
 
 @dataclass(frozen=True)
-class Matricula:
+class GrupoAsignatura:
     asignatura: str
     grupo: str
-    subgrupo: str
+    subgrupo: str | None
