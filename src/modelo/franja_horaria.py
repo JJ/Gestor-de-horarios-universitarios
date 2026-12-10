@@ -3,6 +3,11 @@ from datetime import time
 from enum import Enum, auto
 
 
+class Cuatrimestre(Enum):
+    PRIMERO = auto()
+    SEGUNDO = auto()
+
+
 class DiaSemana(Enum):
     LUNES = auto()
     MARTES = auto()
@@ -13,6 +18,7 @@ class DiaSemana(Enum):
 
 @dataclass(frozen=True)
 class FranjaHoraria:
+    cuatrimestre: Cuatrimestre
     dia: DiaSemana
     inicio: time
     fin: time
